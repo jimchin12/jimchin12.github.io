@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>淺談常見先天性心臟病｜秦家翊醫師兒童心臟衛教</title>
+<meta name="claude:search" content="秦家翊醫師的家長衛教頁：淺談常見先天性心臟病。內容來自醫師的講座簡報：心臟基本結構、肺循環與體循環、胎兒循環的卵圓孔與動脈導管、出生後的轉變、先天性心臟病的定義與發生率；心室中隔缺損（VSD）、心房中隔缺損（ASD）、卵圓孔未閉（PFO）與 ASD 的差別、開放性動脈導管（PDA）；居家警訊表、需要立即就醫的情況；現代診斷工具、長期追蹤與結語。暖藍色系，使用簡報原圖。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fffaf3,#0f1c2a);
+--ink:light-dark(#1c2a3a,#eef3f8);
+--soft:light-dark(#566577,#b7c6d6);
+--card:light-dark(#ffffff,#16293c);
+--line:light-dark(#eadfce,#2a4058);
+--deep:#173f66;--wine:#1f5f97;--warm:#e2683f;--peach:#ffe3cf;
+--hi:light-dark(#1d62a3,#8cc4f0);
+--hibg:light-dark(#fdebdd,#3a2a22);
+--bluebg:light-dark(#e6f0fa,#1b3550);
+--alert:light-dark(#b8401c,#ff9d7a);
+--alertbg:light-dark(#fff1e8,#3a2419);
+--sun:#f6b51e;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--hi)}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+h2{font-size:clamp(26px,4.6vw,36px);font-weight:900}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}
+ul{padding-inline-start:1.2em;margin:0 0 1em}
+li{margin:.25em 0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(18px,4vw)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.top{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;border-bottom:1px solid #2a5a86}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-height:58px}
+.brand{color:#fff;text-decoration:none;font-weight:900;font-size:19px;display:flex;align-items:center;gap:10px}
+.brand svg{width:28px;height:28px;flex:none}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{color:#e4eef8;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+.top nav a:hover{background:#25547f;color:#fff}
+.hero{background:radial-gradient(70% 90% at 85% 30%,#ffcf9e 0%,#f6a46f 16%,#3f86c4 46%,#24609a 72%,#1b4c7c 100%);color:#fff;overflow:hidden}
+@media(max-width:819px){.hero{background:radial-gradient(90% 45% at 50% 100%,#ffcf9e 0%,#f6a46f 25%,#3f86c4 60%,#24609a 100%)}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center;padding-top:34px;padding-bottom:34px}
+@media(min-width:820px){.hero .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}}
+.crumb{font-size:15px;margin-bottom:14px}
+.crumb a{color:#e4eef8}
+.kicker{display:inline-block;background:var(--warm);color:#fff;border-radius:999px;padding:4px 14px;font-size:15px;font-weight:700;margin-bottom:16px}
+.hero h1{font-size:clamp(36px,7vw,56px);font-weight:900;line-height:1.1;margin-bottom:14px}
+.hero p.lead{font-size:18px;color:#eef5fb;max-width:34em}
+.hero .by{font-size:15px;color:#ffe3cf;margin:0}
+.hero .art svg{width:100%;max-width:340px;height:auto;display:block;margin:0 auto}
+.toc{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.toc li{margin:0}
+.toc a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;text-decoration:none;font-size:15px}
+.toc a:hover{background:rgba(255,255,255,.26)}
+section{padding:clamp(38px,6vw,64px) 0}
+section.alt{background:var(--card);border-block:1px solid var(--line)}
+.num{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--wine);color:#fff;font-size:18px;font-weight:900;margin-right:10px;vertical-align:4px}
+.intro{font-size:18px;max-width:42em}
+.big{font-size:clamp(20px,3vw,25px);font-weight:700;line-height:1.5;color:var(--hi);border-left:6px solid var(--warm);padding:4px 0 4px 16px;margin:0 0 22px;max-width:30em}
+.two{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+section.alt .card{background:var(--bg)}
+.card h3{margin-bottom:.35em}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.card .ic{display:block;width:64px;height:64px;margin-bottom:10px}
+.fig{background:var(--bluebg);border-radius:18px;padding:16px;margin:0}
+.fig svg{display:block;width:100%;height:auto}
+.fig figcaption{font-size:15px;color:var(--soft);margin-top:8px;text-align:center}
+.alertbox{background:var(--alertbg);border:2px solid var(--warm);border-radius:20px;padding:clamp(18px,3vw,28px)}
+.alertbox h2,.alertbox h3{color:var(--alert)}
+.signs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin:16px 0}
+.sign{background:var(--card);border-radius:16px;padding:16px;display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;font-weight:700;font-size:18px;line-height:1.45}
+.sign svg{width:56px;height:56px}
+.sign small{display:block;font-weight:400;font-size:15px;color:var(--soft)}
+.callout{font-weight:700;margin:0}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));counter-reset:s}
+.steps li{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 58px;position:relative;counter-increment:s}
+section.alt .steps li{background:var(--bg)}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--warm);color:#fff;display:grid;place-items:center;font-weight:900}
+.steps b{display:block;font-size:18px}
+.steps span{font-size:15px;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px;background:var(--hibg);color:var(--hi);margin-bottom:8px}
+.quiz{display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+section.alt details{background:var(--bg)}
+summary{cursor:pointer;padding:16px 0;font-weight:700;list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary .q{background:var(--wine);color:#fff;border-radius:10px;padding:0 10px;font-size:15px;line-height:28px}
+summary .open{color:var(--hi);font-size:14px;white-space:nowrap;line-height:28px}
+details[open] summary .open{visibility:hidden}
+details .a{border-top:1px dashed var(--line);padding:12px 0 16px}
+details .a p:last-child{margin:0}
+.next{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.main{background:var(--warm);color:#fff}
+.btn.main:hover{background:#c9572f}
+.btn.line{border:2px solid var(--hi);color:var(--hi)}
+footer{background:var(--deep);color:#dce8f3;padding:36px 0 44px;font-size:15px}
+footer .wrap{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){footer .wrap{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+footer b{color:#fff}
+footer a{color:#cfe6fb}
+footer .warn{background:#24557f;border-radius:14px;padding:14px 16px}
+
+.hero .art .disc{width:min(100%,300px);aspect-ratio:1;margin:0 auto;border-radius:50%;background:#fff3e6;display:grid;place-items:center;box-shadow:0 14px 34px rgba(10,35,60,.3)}
+.hero .art .disc img{width:64%;height:auto}
+.hero .sub{font-size:clamp(19px,2.8vw,23px);font-weight:700;color:#ffe3cf;margin:-4px 0 14px}
+.ph{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin:0}
+.ph img{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:15px;color:#566577;margin-top:8px;text-align:center}
+.ph figcaption b{display:block;color:#1f5f97;font-size:18px}
+.eq{display:grid;gap:6px;margin:0 0 18px}
+.eq div{font-size:clamp(32px,6vw,52px);font-weight:900;line-height:1.2;color:var(--hi)}
+.eq div span{color:var(--warm)}
+.ic{display:block;width:72px;height:72px;object-fit:contain;margin-bottom:10px;background:#fff;border-radius:16px;padding:8px;box-sizing:content-box}
+.vs{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.vs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.vs .col{border-radius:18px;padding:18px;display:grid;gap:10px;align-content:start}
+.vs .col.n{background:var(--card);border:1px solid var(--line)}
+.vs .col.m{background:var(--deep);color:#fff}
+.vs .col h3{margin:0 0 4px}
+.vs .col.m h3{color:#ffd0a8}
+.vs .it{border-radius:12px;padding:10px 14px;background:var(--bg)}
+.vs .col.m .it{background:#24557f}
+.vs .it b{display:block;font-size:18px}
+.vs .it span{font-size:15px}
+.vs .col.n .it span{color:var(--soft)}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:16px}
+.tbl th,.tbl td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+.tbl thead th{background:var(--wine);color:#fff;font-size:17px}
+.tbl thead th.p{background:#d9932c;color:#1c2a3a}
+.tbl tbody th{color:var(--hi);white-space:nowrap;width:1%}
+.tscroll{overflow-x:auto;border-radius:18px}
+.tools{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.tools .card.key{border:2px solid var(--wine);background:var(--bluebg)}
+.badge{display:inline-block;background:var(--warm);color:#fff;border-radius:8px;padding:0 10px;font-size:15px;font-weight:700;margin-top:6px}
+.ppsnote{background:var(--bluebg);border-radius:14px;padding:12px 16px;font-weight:700}
+.figs{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.figs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.figs3{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.tx{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));list-style:none;padding:0;margin:0}
+.tx li{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;font-weight:700;font-size:19px;color:var(--hi)}
+.tx li img{display:block;height:72px;width:auto;max-width:90px;margin:0 auto 8px;background:#fff;border-radius:14px;padding:8px}
+.prog{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.prog{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.prog .card h3{color:var(--hi)}
+.prog .hl{background:var(--bluebg);border-radius:12px;padding:12px 14px;font-weight:700;margin-top:10px}
+.remind{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:center;background:var(--hibg);border-left:8px solid var(--deep);border-radius:18px;padding:clamp(18px,3vw,28px)}
+.remind h2{font-size:clamp(22px,3.6vw,30px);margin-bottom:.3em}
+.remind p{margin:0;font-size:18px}
+.hr{display:grid;gap:14px}
+.hr .row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center}
+.hr .lab{font-weight:700;font-size:16px;text-align:right}
+.hr .track{position:relative;height:40px;background:var(--bluebg);border-radius:10px}
+.hr .bar{position:absolute;top:6px;bottom:6px;background:linear-gradient(90deg,#9cc3e6,#3f86c4);border-radius:8px}
+.hr .avg{position:absolute;top:2px;width:36px;height:36px;margin-left:-18px;border-radius:50%;background:var(--warm);color:#fff;font-size:13px;font-weight:900;display:grid;place-items:center;border:2px solid #fff}
+.hr .lo,.hr .hi{position:absolute;top:50%;transform:translateY(-50%);font-size:14px;font-weight:700;color:var(--ink)}
+.hr .lo{margin-left:-6px;transform:translate(-100%,-50%)}
+.hr .hi{margin-left:6px}
+.hr .axis{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px}
+.hr .ticks{position:relative;height:22px;font-size:13px;color:var(--soft)}
+.hr .ticks span{position:absolute;transform:translateX(-50%)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:15px;color:var(--soft);margin-top:10px}
+.legend i{display:inline-block;width:22px;height:12px;border-radius:4px;background:linear-gradient(90deg,#9cc3e6,#3f86c4);vertical-align:middle;margin-right:6px}
+.legend i.d{width:16px;height:16px;border-radius:50%;background:var(--warm)}
+.psvt{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border-radius:18px;padding:18px}
+@media(min-width:620px){.psvt{grid-template-columns:110px minmax(0,1fr)}}
+.psvt img{width:96px;height:auto;background:#fff;border-radius:16px;padding:8px}
+.psvt .t{font-size:28px;font-weight:900;color:var(--alert);line-height:1.2}
+.cardio{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}
+.cardio li{margin:0;padding-left:28px;position:relative}
+.cardio li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:12px;border-radius:50%;background:var(--warm)}
+.cardio b{color:var(--hi)}
+
+.hero .art .heartcard{width:min(100%,320px);margin:0 auto;border-radius:28px;background:#fff;padding:10px;box-shadow:0 14px 34px rgba(10,35,60,.3)}
+.hero .art .heartcard img{display:block;width:100%;height:auto;border-radius:20px}
+.dz{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);align-items:start}
+@media(min-width:820px){.dz{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+.dz + .dz{margin-top:48px;padding-top:40px;border-top:1px dashed var(--line)}
+.pill{display:inline-block;background:var(--bluebg);color:var(--hi);border-radius:999px;padding:3px 14px;font-size:15px;font-weight:700;margin:0 0 14px}
+.pill.w{background:var(--hibg);color:var(--alert)}
+.sub2{font-size:20px;font-weight:700;color:var(--hi);margin:0 0 6px}
+.em{color:var(--alert);font-weight:700}
+.path{background:var(--bg);border-radius:12px;padding:10px 14px;font-weight:700;line-height:1.9}
+.vs .col.m .path{background:#24557f}
+.tline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:6px 0 18px;position:relative}
+.tline::before{content:"";position:absolute;left:12.5%;right:12.5%;top:21px;height:3px;background:var(--warm);border-radius:2px}
+.tline div{text-align:center;position:relative;font-size:15px}
+.tline b{display:grid;place-items:center;width:44px;height:44px;margin:0 auto 6px;border-radius:50%;background:var(--card);border:3px solid var(--warm);font-size:13px;color:var(--alert)}
+.tline span{display:block;color:var(--soft)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}
+.stat .n{font-size:clamp(40px,7vw,58px);font-weight:900;color:var(--hi);line-height:1.1}
+.stat .s{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.stat .s b{display:block;font-size:26px;color:var(--warm)}
+.stat .s span{font-size:15px;color:var(--soft)}
+.facts{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.facts li{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:baseline}
+.facts li b{background:var(--bluebg);color:var(--hi);border-radius:999px;padding:2px 12px;font-size:15px;white-space:nowrap}
+.facts li span{color:var(--soft);font-size:16px}
+.nl{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:n}
+.nl li{margin:0;padding-left:44px;position:relative;counter-increment:n}
+.nl li::before{content:counter(n);position:absolute;left:0;top:2px;width:30px;height:30px;border-radius:9px;background:var(--wine);color:#fff;display:grid;place-items:center;font-weight:900;font-size:15px}
+.nl.ok li::before{content:"✓";background:#2c8a6a}
+.keyline{background:var(--bluebg);border-radius:14px;padding:14px 18px;font-weight:700;margin-top:16px}
+.em6{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));counter-reset:e}
+.em6 li{margin:0;background:var(--card);border-radius:14px;padding:12px 14px 12px 52px;position:relative;font-weight:700;counter-increment:e}
+.em6 li::before{content:counter(e);position:absolute;left:12px;top:11px;width:28px;height:28px;border-radius:50%;background:var(--warm);color:#fff;display:grid;place-items:center;font-size:14px}
+.big90{display:grid;gap:18px;grid-template-columns:minmax(0,1fr);align-items:center}
+@media(min-width:820px){.big90{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}}
+.ph.wide img{max-width:none}
+
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C9 23 3 18 3 11.5 3 7.5 6 5 9.5 5c2.6 0 4.6 1.5 6.5 4 1.9-2.5 3.9-4 6.5-4C26 5 29 7.5 29 11.5 29 18 23 23 16 28Z" fill="#f08a5d"/><path d="M5 15h6l2-4 3 9 2.5-6H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>秦家翊 醫師</a>
+  <nav aria-label="主要選單"><a href="index.html#topics">衛教主題</a><a href="index.html#about">關於醫師</a></nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <div class="crumb"><a href="index.html#topics">← 所有衛教主題</a></div>
+   <span class="kicker">兒童心臟衛教</span>
+   <h1>淺談常見先天性心臟病</h1>
+   <p class="sub">從寶寶在媽媽肚子裡說起</p>
+   <p class="lead">先天性心臟病是寶寶出生時就存在的心臟結構或功能異常，約每 100 個新生兒就有 1 個。這一頁從心臟結構與胎兒循環說起，介紹 VSD、ASD、PFO 與 PDA，以及家長要留意的警訊、診斷方式與長期追蹤。</p>
+   <p class="by">秦家翊醫師｜兒童心臟專科</p>
+   <ul class="toc"><li><a href="#basics">基礎知識</a></li><li><a href="#types">常見疾病</a></li><li><a href="#watch">臨床觀察</a></li><li><a href="#care">治療預後</a></li></ul>
+  </div>
+  <div class="art"><div class="heartcard"><img src="img/chd-structure.jpg" alt="心臟的基本結構插圖" width="900" height="900"></div></div>
+ </div>
+</section>
+
+<section id="basics">
+ <div class="wrap">
+  <h2><span class="num">1</span>心臟的結構與循環</h2>
+  <div class="dz">
+   <div>
+    <h3>心臟的基本結構：我們的幫浦</h3>
+    <ul class="nl ok">
+     <li><b>四個腔室：</b>左心房、左心室、右心房、右心室。上方為「房」，下方為「室」，分別負責接收與打出血液。</li>
+     <li><b>血液循環：</b>右心收集回流的缺氧血送往肺部交換氧氣；左心則將含氧血送到全身。心臟一天約跳動 10 萬次，把血液推送至全身每個角落。</li>
+     <li><b>中隔的角色：</b>把左、右兩側心室與心房隔開，避免含氧血與缺氧血混合。</li>
+    </ul>
+   </div>
+   <figure class="ph"><img src="img/chd-structure.jpg" alt="心臟的基本結構：標示上下腔靜脈、主動脈、肺動脈、肺靜脈、四個腔室與各瓣膜" width="900" height="900" loading="lazy"></figure>
+  </div>
+
+  <h3 style="margin-top:44px">兩個循環系統：肺循環與體循環</h3>
+  <div class="vs">
+   <div class="col n">
+    <h3>肺循環</h3>
+    <p style="margin:0">把<b>缺氧血</b>送到肺部交換氧氣，再把<b>含氧血</b>帶回心臟。</p>
+    <div class="path">右心房 → 右心室<br>→ 肺動脈 → 肺部<br>→ 肺靜脈 → 左心房</div>
+   </div>
+   <div class="col m">
+    <h3>體循環</h3>
+    <p style="margin:0">把<b>含氧血</b>送到全身組織器官，再把<b>缺氧血</b>帶回心臟。</p>
+    <div class="path">左心房 → 左心室<br>→ 主動脈 → 全身<br>→ 大靜脈 → 右心房</div>
+   </div>
+  </div>
+  <p class="keyline">兩個循環必須分工合作、互不相通，寶寶才能健康成長。</p>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>神奇的胎兒循環：與出生後的不同</h2>
+  <p class="intro">胎兒在子宮內<b>不靠肺部呼吸</b>，氧氣全部來自媽媽的胎盤。因此寶寶的心臟有兩個「特殊通道」：</p>
+  <div class="two" style="margin-bottom:18px">
+   <div class="card"><span class="tag">1</span><h3>卵圓孔（Foramen Ovale）</h3><p>在心房中隔上的小門，讓血液直接從右心房流向左心房，繞過尚未啟用的肺部。</p></div>
+   <div class="card"><span class="tag">2</span><h3>動脈導管（Ductus Arteriosus）</h3><p>連接肺動脈與主動脈的通道，讓血液避開未擴張的肺部，直接進入主動脈循環全身。</p></div>
+  </div>
+  <figure class="ph"><img src="img/chd-fetal.jpg" alt="胎兒期循環與出生後循環比較圖：胎兒期卵圓孔與動脈導管開放，出生後變成卵圓窩與動脈韌帶" width="1400" height="933" loading="lazy"></figure>
+
+  <h2 style="margin-top:48px">出生後的轉變：第一聲哭泣的關鍵</h2>
+  <div class="tline" aria-hidden="true">
+   <div><b>0s</b>出生瞬間</div>
+   <div><b>分鐘</b>第一聲哭泣</div>
+   <div><b>小時</b>24–72 小時</div>
+   <div><b>幾週</b>完全關閉</div>
+  </div>
+  <ol class="steps">
+   <li><b>肺部擴張</b><span>寶寶第一次哭泣時，肺部充滿空氣並開始呼吸交換氧氣。</span></li>
+   <li><b>壓力翻轉</b><span>肺部血流大增，肺循環壓力下降，左心房壓力反而升高。</span></li>
+   <li><b>通道關閉</b><span>壓力差讓卵圓孔自然蓋上，動脈導管也會收縮關閉。</span></li>
+  </ol>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>什麼是先天性心臟病？</h2>
+  <div class="big90">
+   <div>
+    <p class="big">指寶寶<b>出生時就存在</b>的心臟結構或功能異常，可能是心臟壁有破洞、瓣膜異常、大血管位置不對，或上述特殊通道沒有按時關閉。</p>
+    <ul class="facts">
+     <li><b>每 1,000 名新生兒約 8–10 名</b><span>屬於相對常見的先天疾病</span></li>
+     <li><b>90%+ 可治療恢復健康</b><span>隨醫療進步，多數可長期穩定</span></li>
+     <li><b>原因多為「多因子」</b><span>基因、染色體、孕期感染與藥物等共同影響</span></li>
+    </ul>
+   </div>
+   <div class="stat">
+    <div style="color:var(--soft)">新生兒發生率</div>
+    <div class="n">約 1%</div>
+    <div style="font-weight:700;color:var(--hi)">是新生兒最常見的先天結構異常</div>
+    <div class="s"><div><b>~25%</b><span>為心室中隔缺損</span></div><div><b>~10%</b><span>為心房中隔缺損</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="types" class="alt">
+ <div class="wrap">
+  <h2><span class="num">2</span>常見的先天性心臟病</h2>
+  <p class="intro">「牆壁」上的破洞，與沒關好的通道。</p>
+
+  <div class="dz">
+   <div>
+    <h3 style="font-size:26px">心室中隔缺損（VSD）</h3>
+    <span class="pill">最常見的類型｜約佔 25%</span>
+    <p class="sub2">左、右心室之間的牆壁有破洞</p>
+    <p>含氧血會從壓力較高的左心室漏到右心室，造成<span class="em">肺部血流過多</span>、心臟負擔增加。</p>
+    <div class="two">
+     <div class="card"><h3>常見症狀</h3><p>喝奶費力、呼吸急促、體重增加慢、容易感冒。</p></div>
+     <div class="card"><h3>好消息</h3><p>小型缺損約 <b>1/3 ~ 1/2 會自行癒合</b>，多數無須開刀。</p></div>
+    </div>
+   </div>
+   <figure class="ph"><img src="img/chd-vsd.jpg" alt="心室中隔缺損示意圖：左右心室之間的牆壁有破洞，血液由左心室流向右心室" width="900" height="900" loading="lazy"></figure>
+  </div>
+
+  <div class="dz">
+   <div>
+    <h3 style="font-size:26px">心房中隔缺損（ASD）</h3>
+    <span class="pill">約佔 10%｜多在女童</span>
+    <p class="sub2">左、右心房之間的牆壁有破洞</p>
+    <p>症狀通常輕微而不易察覺，許多人到<b>成年才被發現</b>，長期可能導致<span class="em">右心擴大</span>、<span class="em">心律不整</span>或<span class="em">肺高壓</span>。</p>
+    <ol class="nl">
+     <li><b>聽診：</b>可聽到柔和的心雜音，常於健康檢查時發現。</li>
+     <li><b>確診：</b>以心臟超音波檢查為標準。</li>
+     <li><b>治療：</b>目前多數可用<b>心導管關閉</b>，免於開胸手術。</li>
+    </ol>
+   </div>
+   <figure class="ph"><img src="img/chd-asd.jpg" alt="心房中隔缺損示意圖：左右心房之間的牆壁有破洞，並放大顯示血液由左心房流向右心房" width="900" height="900" loading="lazy"></figure>
+  </div>
+
+  <div class="dz" style="grid-template-columns:minmax(0,1fr)">
+   <div>
+    <h3 style="font-size:26px">卵圓孔未閉（PFO）：與 ASD 的差別</h3>
+    <div class="tscroll"><table class="tbl">
+     <thead><tr><th></th><th>PFO 卵圓孔未閉</th><th class="p">ASD 心房中隔缺損</th></tr></thead>
+     <tbody>
+      <tr><th>是什麼</th><td>出生後原本應該關閉的卵圓孔，沒有完全密合而留下小縫隙。</td><td>心房中隔上真正缺少一塊組織，存在持續的左右分流。</td></tr>
+      <tr><th>屬於</th><td>生理性殘存（多數無害）</td><td>病理性結構缺損</td></tr>
+      <tr><th>盛行率</th><td>約 25% 健康成人</td><td>約 1‰ 新生兒</td></tr>
+      <tr><th>處置</th><td>多數無須治療，僅在「不明原因中風」等特定情況下評估</td><td>需追蹤並評估是否以心導管裝置或手術關閉</td></tr>
+     </tbody>
+    </table></div>
+    <p class="keyline">關鍵差異：PFO 是「門沒關緊」、ASD 則是「牆上有洞」。診斷與處理方式不同，需專業評估。</p>
+   </div>
+  </div>
+
+  <div class="dz">
+   <div>
+    <h3 style="font-size:26px">開放性動脈導管（PDA）</h3>
+    <span class="pill w">早產兒中相當常見</span>
+    <p class="sub2">出生 24–72 小時應自行關閉的通道，仍持續開放</p>
+    <p>血液由<span class="em">主動脈分流至肺動脈</span>，造成肺部血流過多、心臟負荷加重。</p>
+    <ul class="facts">
+     <li><b>影響</b><span>血液由主動脈反流至肺動脈，肺部充血。</span></li>
+     <li><b>嚴重性</b><span>大量分流會導致心臟肥大、喘息、生長遲緩。</span></li>
+     <li><b>治療</b><span>早產兒可使用藥物促進關閉；較大嬰幼兒可採心導管栓塞。</span></li>
+    </ul>
+   </div>
+   <figure class="ph"><img src="img/chd-pda.jpg" alt="開放性動脈導管示意圖：圈出連接主動脈與肺動脈之間仍開放的動脈導管" width="900" height="900" loading="lazy"></figure>
+  </div>
+ </div>
+</section>
+
+<section id="watch">
+ <div class="wrap">
+  <h2><span class="num">3</span>臨床觀察與日常照護</h2>
+  <p class="big">家長最重要的角色：發現警訊。</p>
+  <h3>如何發現寶寶的警訊？</h3>
+  <div class="tscroll"><table class="tbl">
+   <thead><tr><th>觀察重點</th><th>警訊表現</th><th>照護建議</th></tr></thead>
+   <tbody>
+    <tr><th>餵食狀況</th><td>喝奶費力、喝喝停停、滿頭大汗</td><td>少量多餐，可諮詢醫師增加奶粉熱量密度</td></tr>
+    <tr><th>呼吸生長</th><td>呼吸急促、胸口起伏明顯、體重增加緩慢</td><td>規則門診量體重，必要時安排胸部 X 光追蹤</td></tr>
+    <tr><th>感染頻率</th><td>頻繁感冒、容易併發肺炎</td><td>規則施打疫苗、減少出入公共場所</td></tr>
+    <tr><th>外觀膚色</th><td>哭鬧時嘴唇或指甲<span class="em">發紫（發紺）</span></td><td><span class="em">立即就醫</span>，觀察血氧變化</td></tr>
+   </tbody>
+  </table></div>
+
+  <div class="alertbox" style="margin-top:36px">
+   <h2>什麼情況需要立即就醫？</h2>
+   <p class="callout">出現以下任一情況，請立刻帶寶寶就醫。</p>
+   <ol class="em6">
+    <li>嘴唇、指甲或臉色發紫（發紺）</li>
+    <li>呼吸急促、胸口明顯凹陷或鼻翼搧動</li>
+    <li>活動力明顯下降、嗜睡、難以喚醒</li>
+    <li>突然完全無法進食、持續嘔吐</li>
+    <li>體重持續下降或無法增加</li>
+    <li>發燒併呼吸喘、活力差</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section id="care" class="alt">
+ <div class="wrap">
+  <h2><span class="num">4</span>治療方式與預後</h2>
+  <p class="intro">現代醫療能為孩子做的事。</p>
+  <h3>現代診斷工具：怎麼確診？</h3>
+  <div class="tools">
+   <div class="card"><h3>產前超音波</h3><p>懷孕約 20–24 週進行高層次超音波，可發現大部分嚴重結構異常。</p></div>
+   <div class="card key"><h3>心臟超音波</h3><p>最重要的工具，能即時看見心臟結構與血流，無輻射、可重複施作。</p></div>
+   <div class="card"><h3>心電圖／X 光</h3><p>輔助評估心律與心臟大小，搭配臨床觀察與聽診作綜合判斷。</p></div>
+   <div class="card"><h3>脈搏血氧篩檢</h3><p>出生 24 小時的常規篩檢，可早期偵測「發紺型」嚴重心臟病。</p></div>
+   <div class="card"><h3>心臟磁振造影</h3><p>複雜病例可進一步用 MRI 或 CT 精準評估解剖構造，輔助手術規劃。</p></div>
+   <div class="card"><h3>心導管檢查</h3><p>可同時診斷與治療：做造影，必要時直接放置裝置關閉缺損。</p></div>
+  </div>
+
+  <h3 style="margin-top:44px">長期追蹤的重要性</h3>
+  <div class="big90">
+   <div>
+    <p>治療結束<b>不等於完全結束</b>，規則追蹤能及早發現殘存問題、確保心臟功能穩定。</p>
+    <ul class="nl ok">
+     <li><b>定期心臟超音波：</b>評估手術或裝置位置、心室功能。</li>
+     <li><b>心律評估：</b>部分患者長期可能出現心律不整，需早期介入。</li>
+     <li><b>運動建議：</b>多數患者可正常運動；劇烈競技類運動需個別評估。</li>
+     <li><b>成年期過渡：</b>青少年期應轉介至「成人先天性心臟病門診」持續追蹤。</li>
+    </ul>
+   </div>
+   <div class="stat">
+    <div style="color:var(--soft)">隨醫療進步</div>
+    <div class="n">90%+</div>
+    <div style="font-weight:700;color:var(--hi)">先天性心臟病兒童<br>可活到成年並擁有正常生活品質</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="remind">
+   <div>
+    <h2>守護心寶貝</h2>
+    <p style="margin-bottom:14px">您的細心觀察，是寶寶最重要的醫療。</p>
+    <ul class="nl ok">
+     <li><b>認識：</b>了解心臟結構與常見疾病，不再恐慌。</li>
+     <li><b>觀察：</b>留意餵食、呼吸、膚色與成長變化。</li>
+     <li><b>諮詢：</b>有疑問請主動諮詢專業小兒心臟科醫師。</li>
+     <li><b>陪伴：</b>與孩子一同走過治療與成長的每一段路。</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="alt">
+ <div class="wrap">
+  <h2>想再多了解？</h2>
+  <h3>兒童心臟科負責……</h3>
+  <ul class="cardio">
+   <li>產前胎兒 – 新生兒／兒童 – 成人期 <b>先天性心臟病</b></li>
+   <li>兒童心臟相關<b>重症</b></li>
+   <li><b>心導管</b>檢查與介入治療：早產兒 – 嬰兒 – 兒童 – 青少年 – 成人</li>
+   <li>兒童與青少年常見<b>心臟疾病、心律不整</b></li>
+   <li>兒童與青少年<b>心臟功能評估、心臟超音波</b></li>
+  </ul>
+  <div class="next"><a class="btn main" href="murmur.html">延伸閱讀：嬰幼兒心雜音</a><a class="btn line" href="index.html#about">關於醫師</a></div>
+ </div>
+</section>
+<footer>
+ <div class="wrap">
+  <div>
+   <p><b>秦家翊 醫師</b>｜兒童心臟衛教</p>
+   <p>本頁內容取自秦家翊醫師的家長衛教講座，供一般衛教參考，不能取代醫師的診察。每個孩子的狀況不同，檢查與治療請以孩子主治醫師的建議為準。</p>
+  </div>
+  <div class="warn">孩子出現昏倒、呼吸困難、嘴唇發紫或臉色發白、活力突然變很差等情況，請立即就醫；情況緊急請撥 <b>119</b>。</div>
+ </div>
+</footer>
+</body>
+</html>

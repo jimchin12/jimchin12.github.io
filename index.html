@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秦家翊醫師兒童心臟衛教</title>
+<meta name="claude:search" content="小兒心臟科醫師的個人衛教網站，給家長看的兒童心臟知識入口。首頁有醫師介紹與衛教主題目錄；目前收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音，嬰幼兒心律不整等其他主題陸續加入。溫暖的藍色調搭配暖橘點綴，配醫師抱著皮卡丘玩偶的照片，川崎病主題配橘紅色心臟插圖並標示冠狀動脈血管瘤；關於醫師列出現職、經歷、學歷與專長。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fffaf3,#0f1c2a);
+--ink:light-dark(#1c2a3a,#eef3f8);
+--soft:light-dark(#566577,#b7c6d6);
+--card:light-dark(#ffffff,#16293c);
+--line:light-dark(#eadfce,#2a4058);
+--deep:#173f66;
+--wine:#1f5f97;--warm:#e2683f;--peach:#ffe3cf;
+--hi:light-dark(#1d62a3,#8cc4f0);
+--hibg:light-dark(#fdebdd,#3a2a22);
+--sun:#f6b51e;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--hi)}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,5vw,40px);font-weight:900}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em}
+ul{padding-inline-start:1.2em;margin:0 0 1em}
+li{margin:.2em 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(18px,4vw)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff;border-bottom:1px solid #2a5a86}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-height:58px}
+.brand{color:#fff;text-decoration:none;font-weight:900;font-size:19px;display:flex;align-items:center;gap:10px}
+.brand svg{width:28px;height:28px;flex:none}
+.top nav{display:flex;gap:4px;flex-wrap:wrap}
+.top nav a{color:#e4eef8;text-decoration:none;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:flex;align-items:center}
+.top nav a:hover{background:#25547f;color:#fff}
+
+/* hero */
+.hero{background:radial-gradient(70% 80% at 80% 35%,#ffcf9e 0%,#f6a46f 18%,#3f86c4 46%,#24609a 72%,#1b4c7c 100%);color:#fff;overflow:hidden}
+@media(max-width:819px){.hero{background:radial-gradient(90% 45% at 50% 100%,#ffcf9e 0%,#f6a46f 25%,#3f86c4 60%,#24609a 100%)}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;align-items:end;padding-top:36px}
+@media(min-width:820px){.hero .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);padding-top:20px}}
+.hero .txt{padding-bottom:44px}
+.kicker{display:inline-block;background:var(--warm);color:#fff;border-radius:999px;padding:4px 14px;font-size:15px;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(40px,8vw,64px);font-weight:900;line-height:1.05;margin-bottom:12px}
+.hero .en{font-size:16px;letter-spacing:.04em;color:#dbe9f6;margin:-6px 0 8px}
+.hero .role{font-size:clamp(18px,2.6vw,22px);font-weight:500;color:#ffe3cf;margin-bottom:18px}
+.hero p.lead{font-size:18px;color:#eef5fb;max-width:32em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:12px;font-weight:700;text-decoration:none;font-size:16px}
+.btn.main{background:var(--warm);color:#fff}
+.btn.main:hover{background:#c9572f}
+.btn.ghost{border:2px solid #9cc3e6;color:#fff}
+.btn.ghost:hover{border-color:#fff}
+.photo{position:relative;justify-self:center;width:min(100%,400px);margin-bottom:40px}
+.photo img{display:block;width:100%;height:auto;border-radius:28px;border:6px solid #fff3e6;box-shadow:0 18px 40px rgba(10,35,60,.35)}
+.photo .ecg{position:absolute;left:-10%;right:-10%;bottom:-36px;height:70px;pointer-events:none}
+
+/* sections */
+section{padding:clamp(40px,6vw,72px) 0}
+section.alt{background:var(--card);border-block:1px solid var(--line)}
+.intro{font-size:18px;color:var(--soft);max-width:44em;margin-bottom:26px}
+
+/* featured topic */
+.feature{display:grid;grid-template-columns:minmax(0,1fr);background:var(--wine);color:#fff;border-radius:24px;overflow:hidden}
+@media(min-width:820px){.feature{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+.feature .body{padding:clamp(22px,4vw,40px)}
+.feature h3{font-size:clamp(28px,4.4vw,40px);font-weight:900;margin-bottom:10px}
+.feature p{color:#e6f0fa}
+.chips{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{margin:0;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 12px;font-size:14px}
+.feature .btn.main{background:#fff;color:var(--wine)}
+.feature .btn.main:hover{background:#ffe3cf}
+.feature .art{background:#fff3e6;display:grid;place-items:center;padding:20px}
+.kdheart{margin:0;text-align:center}
+.kdwrap{position:relative;width:min(100%,260px);margin:0 auto}
+.kdheart img{display:block;width:100%;height:auto}
+.kdheart .ring{position:absolute;left:71%;top:40%;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border:3px dashed #173f66;border-radius:50%}
+.kdheart .lbl{position:absolute;left:66%;top:51%;transform:translateX(-50%);white-space:nowrap;background:#173f66;color:#fff;font-size:14px;font-weight:700;padding:3px 10px;border-radius:999px;box-shadow:0 3px 8px rgba(10,35,60,.25)}
+.kdheart .lbl::before{content:"";position:absolute;left:50%;top:-6px;margin-left:-6px;border:6px solid transparent;border-top:0;border-bottom-color:#173f66}
+.kdheart figcaption{margin-top:10px;font-weight:700;font-size:17px;color:#1f5f97}
+.updated{font-size:14px;color:#cfe2f4;margin:14px 0 0}
+
+/* upcoming */
+.soon-h{margin:40px 0 14px;font-size:20px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+section.alt .card{background:var(--bg)}
+.card h3{margin-bottom:.3em}
+.card p{color:var(--soft);font-size:16px;margin:0}
+.card .tag{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:1px 10px;background:var(--hibg);color:var(--hi);margin-bottom:10px}
+.card svg{display:block;width:44px;height:44px;margin-bottom:10px}
+.grid.live{margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+a.card.topic{display:block;text-decoration:none;color:var(--ink);border-width:2px;transition:border-color .15s,transform .15s}
+a.card.topic:hover{border-color:var(--warm);transform:translateY(-2px)}
+a.card.topic h3{font-size:22px}
+a.card.topic .go{display:inline-block;margin-top:12px;font-weight:700;color:var(--warm)}
+@media(prefers-reduced-motion:reduce){a.card.topic{transition:none}a.card.topic:hover{transform:none}}
+
+/* about */
+.about .who .name{font-size:20px;margin:0 0 4px}
+.about .who .name b{font-size:24px}
+.about .who .name span{display:block;color:var(--soft);font-size:16px;letter-spacing:.03em}
+.cv{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);margin:22px 0 40px}
+@media(min-width:820px){.cv{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.cv div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.cv h3{margin:0 0 8px;font-size:18px;color:var(--hi);display:flex;align-items:center;gap:8px}
+.cv h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--warm);flex:none}
+.cv ul{margin:0;padding-left:1.2em}
+.cv li{margin:4px 0;font-size:16px}
+.how{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){.how{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
+.how p{font-size:18px}
+.principles{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.principles li{margin:0;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+section.alt .principles li{background:var(--bg)}
+.principles i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--warm);color:#fff;font-style:normal;font-weight:900}
+.principles b{display:block}
+.principles span{color:var(--soft);font-size:16px}
+
+/* clinic */
+.small{font-size:14px;color:var(--soft)}
+.card.clin p,.card.clin li{color:var(--ink);font-size:16px}
+.card.clin h3{font-size:19px}
+
+footer{background:var(--deep);color:#dce8f3;padding:36px 0 44px;font-size:15px}
+footer .wrap{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:820px){footer .wrap{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+footer b{color:#fff}
+footer .warn{background:#24557f;border-radius:14px;padding:14px 16px}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C9 23 3 18 3 11.5 3 7.5 6 5 9.5 5c2.6 0 4.6 1.5 6.5 4 1.9-2.5 3.9-4 6.5-4C26 5 29 7.5 29 11.5 29 18 23 23 16 28Z" fill="#f08a5d"/><path d="M5 15h6l2-4 3 9 2.5-6H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>秦家翊 醫師</a>
+  <nav aria-label="主要選單"><a href="#topics">衛教主題</a><a href="#about">關於醫師</a></nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home" style="padding:0">
+ <div class="wrap">
+  <div class="txt">
+   <span class="kicker">兒童心臟衛教</span>
+   <h1>秦家翊 醫師</h1>
+   <div class="en">Chia-Yi Chin, MD, MS</div>
+   <div class="role">小兒心臟專科醫師</div>
+   <p class="lead">這裡整理寫給家長的兒童心臟衛教資料。內容依據國際指引與醫學文獻，改寫成好懂的中文，方便你在家慢慢讀，也能在回診前拿出來對照。</p>
+   <div class="cta"><a class="btn main" href="#topics">看衛教主題</a><a class="btn ghost" href="#about">關於醫師</a></div>
+  </div>
+  <div class="photo">
+   <img src="photo.jpg" alt="秦家翊醫師穿著白袍、掛著聽診器，抱著皮卡丘玩偶的照片" width="612" height="772">
+   <svg class="ecg" viewBox="0 0 400 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40H120l10-14 10 14h20l8-34 12 60 10-26h40l12-10 12 10H400" fill="none" stroke="#ffd0a8" stroke-width="3" stroke-linejoin="round" opacity=".9"/></svg>
+  </div>
+ </div>
+</section>
+
+<section id="topics">
+ <div class="wrap">
+  <h2>衛教主題</h2>
+  <p class="intro">每個主題都附參考資料，內容會隨指引更新。每個孩子狀況不同，實際的檢查、用藥與活動建議，請以孩子主治醫師的指示為準。</p>
+
+  <article class="feature">
+   <div class="body">
+    <h3>川崎病家長須知</h3>
+    <p>川崎病是幼兒最常見的後天性心臟病原因。這篇帶你看懂症狀、診斷、急性期治療，以及依冠狀動脈狀況分組的長期追蹤。</p>
+    <ul class="chips"><li>依 2017／2024 AHA 科學聲明</li><li>症狀插圖</li><li>五種分級的追蹤清單，可逐項打勾</li><li>立刻就醫的警訊</li></ul>
+    <a class="btn main" href="kawasaki.html">閱讀全文</a>
+    <p class="updated">更新日期：2026 年 12 月 12 日</p>
+   </div>
+   <div class="art">
+    <figure class="kdheart"><div class="kdwrap"><img src="img/kd-heart.png" alt="橘紅色心臟插圖，虛線圈起處標示冠狀動脈血管瘤" width="548" height="820"><span class="ring" aria-hidden="true"></span><span class="lbl">冠狀動脈血管瘤</span></div><figcaption>冠狀動脈＝供應心臟的血管</figcaption></figure>
+   </div>
+  </article>
+
+  <div class="grid live">
+   <a class="card topic" href="chd.html">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 38C13 32 5 26 5 17c0-5 4-9 9-9 3.5 0 6 2 8 5 2-3 4.5-5 8-5 5 0 9 4 9 9 0 9-8 15-17 21Z" fill="#cfe2f4" stroke="#1f5f97" stroke-width="2.5"/><circle cx="22" cy="22" r="4" fill="#fff" stroke="#e2683f" stroke-width="2.5"/></svg>
+    <span class="tag">新上線</span><h3>淺談常見先天性心臟病</h3><p>從心臟結構與胎兒循環說起，認識 VSD、ASD、PFO 與 PDA，以及要留意的警訊、診斷與長期追蹤。</p><span class="go">閱讀全文 →</span>
+   </a>
+   <a class="card topic" href="murmur.html">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M15 15c-4-3-9 0-8 5 1 5 6 8 9 10 3-2 8-5 9-10 1-5-4-8-8-5-1 1-1 2-1 2s0-1-1-2Z" fill="#f4a3ad" stroke="#9d1630" stroke-width="1.6"/><path d="M28 18c4 3 4 9 0 12M32 14c6 5 6 15 0 20" fill="none" stroke="#e2683f" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="tag">新上線</span><h3>認識嬰幼兒心雜音</h3><p>心雜音是聲音不是疾病；哪些警訊要找兒童心臟科，以及開放性動脈導管、心室中膈缺損的治療。</p><span class="go">閱讀全文 →</span>
+   </a>
+  </div>
+
+  <h3 class="soon-h">陸續加入</h3>
+  <div class="grid" id="soon"></div>
+ </div>
+</section>
+
+<section id="about" class="alt">
+ <div class="wrap about">
+  <div class="who">
+   <h2>關於醫師</h2>
+   <p class="name"><b>秦家翊 醫師</b><span>Chia-Yi Chin, MD, MS</span></p>
+  </div>
+  <div class="cv">
+   <div><h3>現職</h3><ul>
+    <li>新光吳火獅醫院小兒科 主治醫師</li>
+    <li>花蓮慈濟醫院小兒部 兼任主治醫師</li>
+    <li>台灣大學醫學院醫學系小兒學科 兼任講師</li>
+    <li>教育部定講師</li>
+    <li>兒童高級救命術 (APLS+PALS) 指導員</li>
+   </ul></div>
+   <div><h3>專長</h3><ul>
+    <li>兒童心臟病學</li>
+    <li>川崎病</li>
+    <li>兒童心臟超音波及心導管診療</li>
+    <li>兒童急重症照護</li>
+    <li>一般兒科疾病</li>
+   </ul></div>
+   <div><h3>經歷</h3><ul>
+    <li>花蓮慈濟醫院小兒部 小兒心臟科 主任</li>
+    <li>花蓮慈濟醫院小兒部 主治醫師</li>
+    <li>台大兒童醫院小兒部 小兒心臟科 研修醫師</li>
+    <li>台大兒童醫院小兒部 住院醫師</li>
+    <li>台大醫院 不分科 住院醫師</li>
+   </ul></div>
+   <div><h3>學歷</h3><ul>
+    <li>台灣大學醫學院 臨床醫學研究所 碩士</li>
+    <li>慈濟大學醫學院 醫學系 學士</li>
+   </ul></div>
+  </div>
+  <div class="how">
+   <div>
+    <h3>這裡的內容怎麼寫</h3>
+    <p>回家後要注意什麼、什麼時候要再回診，這些說明在看診時不容易一次記住。這個網站把它們整理成可以帶回家的文字，讓你在看診之外也有可靠的資料可以查。</p>
+   </div>
+   <ul class="principles">
+    <li><i>1</i><div><b>依據指引與文獻</b><span>以國際學會的科學聲明與指引為主，每篇附上參考資料。</span></div></li>
+    <li><i>2</i><div><b>寫給家長看</b><span>專有名詞會附上中文說明，重點用圖表和清單整理。</span></div></li>
+    <li><i>3</i><div><b>不取代看診</b><span>每個孩子的情況不同，治療與追蹤以主治醫師的指示為準。</span></div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <p><b>秦家翊 醫師｜兒童心臟衛教</b></p>
+   <p>本站為一般衛教資訊，不能取代醫師的診斷與治療。孩子的實際狀況，請與主治醫師討論。</p>
+  </div>
+  <div class="warn">孩子出現胸痛、呼吸困難、昏倒、臉色發白或發紫等情況，請立即就醫；情況緊急請撥 <b>119</b>。</div>
+ </div>
+</footer>
+
+<script>
+{
+const ic={
+ chd:'<svg viewBox="0 0 44 44"><path d="M22 38C13 32 5 26 5 17c0-5 4-9 9-9 3.5 0 6 2 8 5 2-3 4.5-5 8-5 5 0 9 4 9 9 0 9-8 15-17 21Z" fill="#cfe2f4" stroke="#1f5f97" stroke-width="2.5"/><circle cx="22" cy="22" r="4" fill="#fff" stroke="#e2683f" stroke-width="2.5"/></svg>',
+ arr:'<svg viewBox="0 0 44 44"><rect x="3" y="8" width="38" height="28" rx="7" fill="#e3eef9"/><path d="M5 24h8l3-6 4 12 3-9 3 3h13" fill="none" stroke="#1f5f97" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ cath:'<svg viewBox="0 0 44 44"><path d="M6 38c8-2 10-10 14-16s10-10 16-12" fill="none" stroke="#1f5f97" stroke-width="3" stroke-linecap="round"/><circle cx="36" cy="10" r="5" fill="#e2683f"/><path d="M33 10h6M36 7v6" stroke="#fff" stroke-width="2"/></svg>',
+ als:'<svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="#e3eef9"/><path d="M18 10h8v8h8v8h-8v8h-8v-8h-8v-8h8Z" fill="#e2683f"/></svg>'
+};
+const SOON=[
+ ['arr','嬰幼兒心律不整','嬰幼兒正常的心跳範圍、心跳太快或太慢的異常訊號，以及在家怎麼觀察。'],
+ ['cath','兒童心導管','心導管檢查與治療前後的準備與照顧。'],
+ ['als','兒童急救','孩子發生緊急狀況時的基本處理與求救。']
+];
+document.getElementById('soon').innerHTML=SOON.map(([k,t,d])=>`<div class="card">${ic[k]}<span class="tag">準備中</span><h3>${t}</h3><p>${d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
