@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jimchin12.github.io/sitemap.xml
+Sitemap: https://drjimchin12.com/sitemap.xml
