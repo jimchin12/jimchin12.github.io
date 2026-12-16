@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>秦家翊醫師兒童心臟衛教</title>
-<meta name="description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音等主題。">
+<meta name="description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音、兒童基本救命術等主題。">
 <link rel="canonical" href="https://drjimchin12.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="秦家翊醫師兒童心臟衛教">
 <meta property="og:title" content="秦家翊醫師兒童心臟衛教">
-<meta property="og:description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音等主題。">
+<meta property="og:description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音、兒童基本救命術等主題。">
 <meta property="og:url" content="https://drjimchin12.com/">
 <meta property="og:image" content="https://drjimchin12.com/photo.jpg">
 <meta property="og:locale" content="zh_TW">
@@ -203,6 +203,10 @@ footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0
     <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M15 15c-4-3-9 0-8 5 1 5 6 8 9 10 3-2 8-5 9-10 1-5-4-8-8-5-1 1-1 2-1 2s0-1-1-2Z" fill="#f4a3ad" stroke="#9d1630" stroke-width="1.6"/><path d="M28 18c4 3 4 9 0 12M32 14c6 5 6 15 0 20" fill="none" stroke="#e2683f" stroke-width="2.4" stroke-linecap="round"/></svg>
     <span class="tag">新上線</span><h3>認識嬰幼兒心雜音</h3><p>心雜音是聲音不是疾病；哪些警訊要找兒童心臟科，以及開放性動脈導管、心室中膈缺損的治療。</p><span class="go">閱讀全文 →</span>
    </a>
+   <a class="card topic" href="cpr.html">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M18 10h8v8h8v8h-8v8h-8v-8h-8v-8h8Z" fill="#e2683f"/></svg>
+    <span class="tag">新上線</span><h3>兒童基本救命術</h3><p>一般民眾版：依 2025 年 AHA 準則，學會嬰兒與兒童的 CPR、AED 使用，以及異物哽塞的處理，附教學影片。</p><span class="go">閱讀全文 →</span>
+   </a>
   </div>
 
   <h3 class="soon-h">陸續加入</h3>
@@ -283,8 +287,7 @@ const ic={
 };
 const SOON=[
  ['arr','嬰幼兒心律不整','嬰幼兒正常的心跳範圍、心跳太快或太慢的異常訊號，以及在家怎麼觀察。'],
- ['cath','兒童心導管','心導管檢查與治療前後的準備與照顧。'],
- ['als','兒童急救','孩子發生緊急狀況時的基本處理與求救。']
+ ['cath','兒童心導管','心導管檢查與治療前後的準備與照顧。']
 ];
 document.getElementById('soon').innerHTML=SOON.map(([k,t,d])=>`<div class="card">${ic[k]}<span class="tag">準備中</span><h3>${t}</h3><p>${d}</p></div>`).join('');
 }
