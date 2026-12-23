@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>秦家翊醫師兒童心臟衛教</title>
-<meta name="description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音、兒童基本救命術等主題。">
+<title>秦家翊 醫師 兒童心臟專科</title>
+<meta name="description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音、兒童基本救命術、兒童及青少年胸痛、開放性動脈導管與心導管關閉等衛教文章，並設有衛教影片與醫學新知分類。">
 <link rel="canonical" href="https://drjimchin12.com/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="秦家翊醫師兒童心臟衛教">
-<meta property="og:title" content="秦家翊醫師兒童心臟衛教">
-<meta property="og:description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音、兒童基本救命術等主題。">
+<meta property="og:site_name" content="秦家翊 醫師 兒童心臟專科">
+<meta property="og:title" content="秦家翊 醫師 兒童心臟專科">
+<meta property="og:description" content="秦家翊醫師（小兒心臟專科醫師）寫給家長的兒童心臟衛教網站，收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音、兒童基本救命術、兒童及青少年胸痛、開放性動脈導管與心導管關閉等衛教文章，並設有衛教影片與醫學新知分類。">
 <meta property="og:url" content="https://drjimchin12.com/">
 <meta property="og:image" content="https://drjimchin12.com/photo.jpg">
 <meta property="og:locale" content="zh_TW">
-<meta name="claude:search" content="小兒心臟科醫師的個人衛教網站，給家長看的兒童心臟知識入口。首頁有醫師介紹與衛教主題目錄；目前收錄川崎病家長須知、淺談常見先天性心臟病、認識嬰幼兒心雜音，嬰幼兒心律不整等其他主題陸續加入。溫暖的藍色調搭配暖橘點綴，配醫師抱著皮卡丘玩偶的照片，川崎病主題配橘紅色心臟插圖並標示冠狀動脈血管瘤；關於醫師列出現職、經歷、學歷與專長。">
+<meta name="claude:search" content="小兒心臟科醫師的個人衛教網站，給家長看的兒童心臟知識入口。首頁有醫師介紹、衛教文章、衛教影片與醫學新知分類，以及瀏覽人次；目前收錄川崎病、先天性心臟病、心雜音、兒童急救、胸痛與 PDA 心導管關閉，嬰幼兒心律不整等其他主題陸續加入。溫暖的藍色調搭配暖橘點綴，配醫師抱著皮卡丘玩偶的照片，川崎病主題配橘紅色心臟插圖並標示冠狀動脈血管瘤；關於醫師列出現職、經歷、學歷與專長。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -147,14 +147,25 @@ footer .wrap{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
 footer b{color:#fff}
 footer .warn{background:#24557f;border-radius:14px;padding:14px 16px}
 footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;border-top:1px solid #2d5f8a;padding-top:20px}footer .share .qr{background:#fff;border-radius:12px;padding:8px;width:132px;box-sizing:border-box}footer .share .qr svg{display:block;width:100%;height:auto}footer .share h3{margin:0 0 4px;font-size:17px;color:#fff}footer .share p{margin:0}
+.vgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.vcard{position:relative;display:grid;gap:4px;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:10px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.vcard:hover{border-color:var(--warm)}
+.vcard img{display:block;width:100%;height:auto;border-radius:12px}
+.vcard b{font-size:18px;margin:6px 4px 0}
+.vcard small{color:var(--soft);font-size:14px;margin:0 4px 4px}
+.vcard .th{position:relative;display:block}
+.vcard .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(226,104,63,.92);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.vcard .play::after{content:"";position:absolute;left:22px;top:17px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #fff}
+@media(prefers-reduced-motion:reduce){.vcard{transition:none}}
+.views{display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#5b6b7b;margin:6px 0 0}.views svg{width:18px;height:18px;flex:none}.cnt{display:block;font-size:13.5px;color:#5b6b7b;margin-top:6px}[data-count][hidden]{display:none!important}.hero-v{color:#fff;opacity:.92;margin-top:14px}@media(max-width:430px){.top nav a{padding:10px 8px;font-size:14.5px}}
 </style>
 </head>
-<body>
+<body data-page="home">
 
 <header class="top">
  <div class="wrap">
-  <a class="brand" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C9 23 3 18 3 11.5 3 7.5 6 5 9.5 5c2.6 0 4.6 1.5 6.5 4 1.9-2.5 3.9-4 6.5-4C26 5 29 7.5 29 11.5 29 18 23 23 16 28Z" fill="#f08a5d"/><path d="M5 15h6l2-4 3 9 2.5-6H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>秦家翊 醫師</a>
-  <nav aria-label="主要選單"><a href="#topics">衛教主題</a><a href="#about">關於醫師</a></nav>
+  <a class="brand" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C9 23 3 18 3 11.5 3 7.5 6 5 9.5 5c2.6 0 4.6 1.5 6.5 4 1.9-2.5 3.9-4 6.5-4C26 5 29 7.5 29 11.5 29 18 23 23 16 28Z" fill="#f08a5d"/><path d="M5 15h6l2-4 3 9 2.5-6H27" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>秦家翊 醫師 兒童心臟專科</a>
+  <nav aria-label="主要選單"><a href="#topics">衛教文章</a><a href="videos.html">衛教影片</a><a href="#news">醫學新知</a><a href="#about">關於醫師</a></nav>
  </div>
 </header>
 
@@ -162,12 +173,13 @@ footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0
 <section class="hero" id="home" style="padding:0">
  <div class="wrap">
   <div class="txt">
-   <span class="kicker">兒童心臟衛教</span>
+   <span class="kicker">兒童心臟專科</span>
    <h1>秦家翊 醫師</h1>
    <div class="en">Chia-Yi Chin, MD, MS</div>
    <div class="role">小兒心臟專科醫師</div>
    <p class="lead">這裡整理寫給家長的兒童心臟衛教資料。內容依據國際指引與醫學文獻，改寫成好懂的中文，方便你在家慢慢讀，也能在回診前拿出來對照。</p>
-   <div class="cta"><a class="btn main" href="#topics">看衛教主題</a><a class="btn ghost" href="#about">關於醫師</a></div>
+   <div class="cta"><a class="btn main" href="#topics">看衛教文章</a><a class="btn ghost" href="#about">關於醫師</a></div>
+   <p class="views hero-v" data-count="home" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/></svg>首頁累計瀏覽 <b></b> 人次</p>
   </div>
   <div class="photo">
    <img src="photo.jpg" alt="秦家翊醫師穿著白袍、掛著聽診器，抱著皮卡丘玩偶的照片" width="612" height="772">
@@ -178,7 +190,7 @@ footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0
 
 <section id="topics">
  <div class="wrap">
-  <h2>衛教主題</h2>
+  <h2>衛教文章</h2>
   <p class="intro">每個主題都附參考資料，內容會隨指引更新。每個孩子狀況不同，實際的檢查、用藥與活動建議，請以孩子主治醫師的指示為準。</p>
 
   <article class="feature">
@@ -187,7 +199,7 @@ footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0
     <p>川崎病是幼兒最常見的後天性心臟病原因。這篇帶你看懂症狀、診斷、急性期治療，以及依冠狀動脈狀況分組的長期追蹤。</p>
     <ul class="chips"><li>依 2017／2024 AHA 科學聲明</li><li>症狀插圖</li><li>五種分級的追蹤清單，可逐項打勾</li><li>立刻就醫的警訊</li></ul>
     <a class="btn main" href="kawasaki.html">閱讀全文</a>
-    <p class="updated">更新日期：2026 年 12 月 12 日</p>
+    <p class="updated">更新日期：2026 年 12 月 12 日<span class="cnt" data-count="page-kawasaki" hidden>瀏覽 <b></b> 人次</span></p>
    </div>
    <div class="art">
     <figure class="kdheart"><div class="kdwrap"><img src="img/kd-heart.png" alt="橘紅色心臟插圖，虛線圈起處標示冠狀動脈血管瘤" width="548" height="820"><span class="ring" aria-hidden="true"></span><span class="lbl">冠狀動脈血管瘤</span></div><figcaption>冠狀動脈＝供應心臟的血管</figcaption></figure>
@@ -197,20 +209,48 @@ footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0
   <div class="grid live">
    <a class="card topic" href="chd.html">
     <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 38C13 32 5 26 5 17c0-5 4-9 9-9 3.5 0 6 2 8 5 2-3 4.5-5 8-5 5 0 9 4 9 9 0 9-8 15-17 21Z" fill="#cfe2f4" stroke="#1f5f97" stroke-width="2.5"/><circle cx="22" cy="22" r="4" fill="#fff" stroke="#e2683f" stroke-width="2.5"/></svg>
-    <span class="tag">新上線</span><h3>淺談常見先天性心臟病</h3><p>從心臟結構與胎兒循環說起，認識 VSD、ASD、PFO 與 PDA，以及要留意的警訊、診斷與長期追蹤。</p><span class="go">閱讀全文 →</span>
+    <span class="tag">新上線</span><h3>淺談常見先天性心臟病</h3><p>從心臟結構與胎兒循環說起，認識 VSD、ASD、PFO 與 PDA，以及要留意的警訊、診斷與長期追蹤。</p><span class="cnt" data-count="page-chd" hidden>瀏覽 <b></b> 人次</span><span class="go">閱讀全文 →</span>
    </a>
    <a class="card topic" href="murmur.html">
     <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M15 15c-4-3-9 0-8 5 1 5 6 8 9 10 3-2 8-5 9-10 1-5-4-8-8-5-1 1-1 2-1 2s0-1-1-2Z" fill="#f4a3ad" stroke="#9d1630" stroke-width="1.6"/><path d="M28 18c4 3 4 9 0 12M32 14c6 5 6 15 0 20" fill="none" stroke="#e2683f" stroke-width="2.4" stroke-linecap="round"/></svg>
-    <span class="tag">新上線</span><h3>認識嬰幼兒心雜音</h3><p>心雜音是聲音不是疾病；哪些警訊要找兒童心臟科，以及開放性動脈導管、心室中膈缺損的治療。</p><span class="go">閱讀全文 →</span>
+    <span class="tag">新上線</span><h3>認識嬰幼兒心雜音</h3><p>心雜音是聲音不是疾病；哪些警訊要找兒童心臟科，以及開放性動脈導管、心室中膈缺損的治療。</p><span class="cnt" data-count="page-murmur" hidden>瀏覽 <b></b> 人次</span><span class="go">閱讀全文 →</span>
    </a>
    <a class="card topic" href="cpr.html">
     <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M18 10h8v8h8v8h-8v8h-8v-8h-8v-8h8Z" fill="#e2683f"/></svg>
-    <span class="tag">新上線</span><h3>兒童基本救命術</h3><p>一般民眾版：依 2025 年 AHA 準則，學會嬰兒與兒童的 CPR、AED 使用，以及異物哽塞的處理，附教學影片。</p><span class="go">閱讀全文 →</span>
+    <span class="tag">新上線</span><h3>兒童基本救命術</h3><p>一般民眾版：依 2025 年 AHA 準則，學會嬰兒與兒童的 CPR、AED 使用，以及異物哽塞的處理，附教學影片。</p><span class="cnt" data-count="page-cpr" hidden>瀏覽 <b></b> 人次</span><span class="go">閱讀全文 →</span>
+   </a>
+   <a class="card topic" href="chestpain.html">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M22 36C14 31 8 26 8 18.5c0-4.3 3.3-7.5 7.3-7.5 2.8 0 5 1.6 6.7 4 1.7-2.4 3.9-4 6.7-4 4 0 7.3 3.2 7.3 7.5C36 26 30 31 22 36Z" fill="#fde2d6" stroke="#e2683f" stroke-width="2.4"/><path d="M18.6 19.2c0-2 1.5-3.4 3.5-3.4s3.5 1.3 3.5 3.1c0 2.6-3.3 2.8-3.3 5.2" fill="none" stroke="#1f5f97" stroke-width="2.6" stroke-linecap="round"/><circle cx="22.3" cy="28.6" r="1.7" fill="#1f5f97"/></svg>
+    <span class="tag">新上線</span><h3>胸口痛，先別慌</h3><p>兒童及青少年胸痛：常見原因、紅綠燈分辨危險警訊、醫師怎麼評估，以及在家怎麼照顧。</p><span class="cnt" data-count="page-chestpain" hidden>瀏覽 <b></b> 人次</span><span class="go">閱讀全文 →</span>
+   </a>
+   <a class="card topic" href="pda.html">
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M8 38c8-2 10-10 14-16s8-9 13-11" fill="none" stroke="#1f5f97" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="11" r="5" fill="#e2683f"/></svg>
+    <span class="tag">新上線</span><h3>開放性動脈導管與心導管關閉</h3><p>PDA 的症狀、診斷與治療選擇，以及經心導管關閉從穿刺到術後追蹤，附兩支家長衛教影片。</p><span class="cnt" data-count="page-pda" hidden>瀏覽 <b></b> 人次</span><span class="go">閱讀全文 →</span>
    </a>
   </div>
 
   <h3 class="soon-h">陸續加入</h3>
   <div class="grid" id="soon"></div>
+ </div>
+</section>
+
+<section id="videos" class="alt">
+ <div class="wrap">
+  <h2>衛教影片</h2>
+  <p class="intro">每支 3 分鐘內、附字幕的家長衛教影片，集中在影片專區，方便隨時查閱。</p>
+  <div class="vgrid">
+   <a class="vcard" href="videos.html#pda"><span class="th"><img src="videos/pda-video-1.jpg" alt="影片畫面：認識開放性動脈導管" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></span><b>① 認識開放性動脈導管</b><small>2 分 48 秒<span data-count="video-pda-1" hidden>・觀看 <b></b> 人次</span></small></a>
+   <a class="vcard" href="videos.html#pda"><span class="th"><img src="videos/pda-video-2.jpg" alt="影片畫面：經心導管關閉開放性動脈導管" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></span><b>② 經心導管關閉 PDA</b><small>2 分 45 秒<span data-count="video-pda-2" hidden>・觀看 <b></b> 人次</span></small></a>
+  </div>
+  <div class="cta" style="margin-top:18px"><a class="btn main" href="videos.html">進入影片專區</a></div>
+ </div>
+</section>
+
+<section id="news">
+ <div class="wrap">
+  <h2>醫學新知</h2>
+  <p class="intro">整理兒童心臟領域值得家長知道的新研究與新指引，用好懂的話說明它對孩子代表什麼。</p>
+  <div class="grid"><div class="card"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#e3eef9"/><path d="M14 12h13l5 5v15H14Z" fill="#fff" stroke="#1f5f97" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 21h10M18 25h10M18 29h6" stroke="#e2683f" stroke-width="2.2" stroke-linecap="round"/></svg><span class="tag">即將推出</span><h3>醫學新知專欄</h3><p>第一篇正在準備中，上線後會放在這裡。</p></div></div>
  </div>
 </section>
 
@@ -266,7 +306,7 @@ footer .share{grid-column:1/-1;display:grid;grid-template-columns:132px minmax(0
 <footer>
  <div class="wrap">
   <div>
-   <p><b>秦家翊 醫師｜兒童心臟衛教</b></p>
+   <p><b>秦家翊 醫師 兒童心臟專科</b></p>
    <p>本站為一般衛教資訊，不能取代醫師的診斷與治療。孩子的實際狀況，請與主治醫師討論。</p>
   </div>
   <div class="warn">孩子出現胸痛、呼吸困難、昏倒、臉色發白或發紫等情況，請立即就醫；情況緊急請撥 <b>119</b>。</div>
@@ -292,5 +332,6 @@ const SOON=[
 document.getElementById('soon').innerHTML=SOON.map(([k,t,d])=>`<div class="card">${ic[k]}<span class="tag">準備中</span><h3>${t}</h3><p>${d}</p></div>`).join('');
 }
 </script>
+<script src="js/stats.js" defer></script>
 </body>
 </html>
