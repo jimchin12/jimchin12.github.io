@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="both">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兒童急救後照顧 Checklist</title>
+<meta name="claude:search" content="A bilingual Traditional Chinese and English bedside checklist for pediatric post-cardiac arrest care, built on the PALS 2025 post-cardiac arrest care checklist. Residents tick items, open cautions under each item, and look up oxygen and ventilation targets, PALICC-2 lung-protective ventilator settings with a tidal volume calculator, vasoactive and hydrocortisone dose ranges with a weight calculator, temperature management and prognosis timing. Orange and charcoal clinical reference style, like a pocket card or ICU bundle sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141210);--ink:light-dark(#1b1917,#f1ece6);--mute:light-dark(#5f5850,#b3aaa0);
+--line:light-dark(#e4ddd5,#3a342e);--panel:light-dark(#faf6f2,#1f1b18);--band:light-dark(#1d1a17,#0c0b0a);
+--acc:light-dark(#d9480f,#ff8a4c);--accbg:light-dark(#fff0e6,#3a2217);--ok:light-dark(#2b8a3e,#69db7c);--warn:light-dark(#b02a1e,#ff8787)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px}
+a{color:var(--acc)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{background:var(--band);color:#f6efe8;padding:22px 0 18px}
+header h1{font-size:clamp(26px,5.5vw,40px);line-height:1.1;margin:0 0 6px;font-weight:700}
+header h1 .en{display:block;font-size:.5em;font-weight:500;color:#ffb38a;margin-top:4px}
+.meta{font-size:14px;color:#d7cdc3;display:flex;flex-wrap:wrap;gap:4px 16px}
+.meta b{color:#fff}
+.disc{margin-top:12px;font-size:14px;background:#2d2621;border-left:4px solid #ff8a4c;padding:8px 12px;color:#efe5db}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;align-items:center;padding-block:8px}
+.scroll{overflow-x:auto;display:flex;gap:6px;flex:1;scrollbar-width:none}
+.scroll a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;padding:8px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);white-space:nowrap}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang button{border:0;background:transparent;color:var(--ink);font:inherit;font-size:13px;padding:8px 10px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--acc);color:#fff}
+[data-lang=zh] .en,[data-lang=en] .zh{display:none!important}
+[data-lang=both] .zh+.en{display:block;color:var(--mute);font-size:.88em;margin-top:2px}
+[data-lang=both] h2 .zh+.en,[data-lang=both] h3 .zh+.en{font-size:.62em;font-weight:500}
+section{padding:22px 0 6px}
+h2{font-size:clamp(22px,4vw,28px);line-height:1.15;margin:0 0 12px}
+h3{font-size:19px;margin:0}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+label{display:block;font-weight:500;margin-bottom:6px}
+input[type=number],input[type=datetime-local]{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+input:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.out{margin-top:8px;font-size:15px}
+.out strong{color:var(--acc);font-size:20px}
+.targets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px}
+.targets div{background:var(--bg);padding:10px 12px}
+.targets .k{font-size:13px;color:var(--mute)}
+.targets .v{font-size:20px;font-weight:700;line-height:1.2}
+.targets .s{font-size:12px;color:var(--mute)}
+.prog{display:flex;align-items:center;gap:12px;margin:4px 0 12px}
+.bar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .2s}
+.grp{border:1px solid var(--line);border-radius:12px;margin:0 0 14px;overflow:hidden}
+.grp>.hd{background:var(--accbg);padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.grp>.hd .n{font-size:14px;color:var(--mute);flex:none}
+.it{border-top:1px solid var(--line);padding:12px 14px}
+.row{display:flex;gap:12px;align-items:flex-start}
+.row input{appearance:none;flex:none;width:30px;height:30px;margin:0;border:2px solid var(--mute);border-radius:7px;background:var(--bg);cursor:pointer;display:grid;place-content:center}
+.row input:checked{background:var(--ok);border-color:var(--ok)}
+.row input:checked::after{content:"";width:9px;height:16px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.row label{font-weight:400;margin:0;cursor:pointer;flex:1;font-size:16px}
+.it.done .row label .zh{text-decoration:line-through;text-decoration-color:var(--ok)}
+.stamp{font-size:12px;color:var(--ok);margin-left:42px}
+.cor{display:inline-block;font-size:12px;color:var(--acc);border:1px solid var(--acc);border-radius:4px;padding:0 5px;margin-top:4px}
+details{margin:6px 0 0 42px}
+summary{cursor:pointer;font-size:14px;color:var(--acc);padding:6px 0;min-height:32px}
+details ul{margin:4px 0 4px;padding-left:18px}
+details li{margin:6px 0;font-size:15px}
+.src{display:inline-block;font-size:12px;color:var(--mute);background:var(--panel);border-radius:4px;padding:0 5px;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:500}
+td .dose{font-weight:700;white-space:nowrap}
+td .calc{color:var(--acc);font-weight:500;display:block;font-size:14px}
+.note{background:var(--panel);border-left:4px solid var(--acc);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0;font-size:15px}
+.note.gap{border-left-color:var(--warn)}
+.btn{font:inherit;font-size:15px;padding:10px 16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.btn.danger{background:var(--warn);border-color:var(--warn);color:#fff}
+.confirm{display:none;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.confirm.on{display:flex}
+ol.refs li{margin:6px 0;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:24px;padding:18px 0 40px;font-size:14px;color:var(--mute)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}details{margin-left:0}.stamp{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <h1><span class="zh">兒童急救後照顧 Checklist</span><span class="en">Pediatric Post–Cardiac Arrest Care Checklist</span></h1>
+  <div class="meta">
+   <span><span class="zh">依據 PALS 2025 Figure 3</span><span class="en">Based on PALS 2025 Figure 3</span></span>
+   <span><span class="zh">更新日期</span><span class="en">Updated</span> <b>2026-12-31</b></span>
+   <span><span class="zh">製作者</span><span class="en">Author</span> <b>秦家翊 Chia-Yi Chin, MD, MS</b></span>
+  </div>
+  <div class="disc"><span class="zh">教學輔助工具，不取代臨床判斷、單位規範與上級醫師指示。勾選紀錄只存在這台裝置的瀏覽器，不會傳給別人，請勿輸入病人姓名等個資。</span><span class="en">Educational aid only; does not replace clinical judgment, local protocols, or attending decisions. Ticks stay in this device’s browser and are not shared. Do not enter patient identifiers.</span></div>
+ </div>
+</header>
+<nav><div class="wrap">
+ <div class="scroll">
+  <a href="#checklist"><span class="zh">Checklist</span><span class="en">Checklist</span></a>
+  <a href="#vent"><span class="zh">呼吸器</span><span class="en">Ventilation</span></a>
+  <a href="#palicc"><span class="zh">PALICC-2</span><span class="en">PALICC-2</span></a>
+  <a href="#drugs"><span class="zh">藥物劑量</span><span class="en">Drugs</span></a>
+  <a href="#beyond"><span class="zh">Fig 3 之外</span><span class="en">Beyond Fig 3</span></a>
+  <a href="#diff"><span class="zh">來源差異</span><span class="en">Discrepancies</span></a>
+  <a href="#refs"><span class="zh">出處</span><span class="en">References</span></a>
+ </div>
+ <div class="lang" role="group" aria-label="Language">
+  <button data-l="both" aria-pressed="true">中/EN</button><button data-l="zh" aria-pressed="false">中</button><button data-l="en" aria-pressed="false">EN</button>
+ </div>
+</div></nav>
+
+<main class="wrap">
+ <div class="tools">
+  <div class="card">
+   <label for="wt"><span class="zh">體重 (kg)</span><span class="en">Weight (kg)</span></label>
+   <input id="wt" type="number" inputmode="decimal" min="0.5" max="150" step="0.1" placeholder="kg">
+   <div class="out" id="fluidOut"></div>
+  </div>
+  <div class="card">
+   <label for="rosc"><span class="zh">ROSC 時間</span><span class="en">Time of ROSC</span></label>
+   <input id="rosc" type="datetime-local">
+   <div class="out" id="roscOut"></div>
+  </div>
+ </div>
+
+ <div class="targets" id="targets"></div>
+
+ <section id="checklist">
+  <h2><span class="zh">床邊 Checklist</span><span class="en">Bedside checklist</span></h2>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><span id="ptxt"></span></div>
+  <div id="list"></div>
+  <button class="btn" id="resetBtn"><span class="zh">清除全部勾選</span><span class="en">Clear all ticks</span></button>
+  <div class="confirm" id="confirm">
+   <span><span class="zh">確定清除這台裝置上所有勾選、體重和 ROSC 時間？</span><span class="en">Clear all ticks, weight and ROSC time on this device?</span></span>
+   <button class="btn danger" id="yesReset"><span class="zh">清除</span><span class="en">Clear</span></button>
+   <button class="btn" id="noReset"><span class="zh">取消</span><span class="en">Cancel</span></button>
+  </div>
+ </section>
+
+ <section id="vent">
+  <h2><span class="zh">呼吸器與氣體目標</span><span class="en">Ventilation and gas targets</span></h2>
+  <table class="stack"><thead><tr><th><span class="zh">項目</span><span class="en">Item</span></th><th><span class="zh">目標／做法</span><span class="en">Target / action</span></th><th><span class="zh">出處</span><span class="en">Source</span></th></tr></thead><tbody id="ventBody"></tbody></table>
+  <h3 id="palicc" style="margin-top:22px"><span class="zh">呼吸器設定：參考 PALICC-2</span><span class="en">Ventilator settings: from PALICC-2</span></h3>
+  <div class="note"><span class="zh">PALS 2025 與 Topjian 2019 只寫「低潮氣容積加 PEEP 的肺保護策略」，沒有給數字。以下數字取自 PALICC-2（2023 兒童 ARDS 國際指引，對象是 PARDS 病人），這裡借用作為急救後插管病童的肺保護參考，不是急救後照顧的專屬建議。SpO₂ 與 PaCO₂ 目標仍以上表 PALS 2025／Topjian 為準。</span><span class="en">PALS 2025 and Topjian 2019 say only “lung-protective strategies with low inspiratory volume and PEEP”, without numbers. The numbers below are from PALICC-2 (2023 international PARDS guidelines, written for patients with PARDS), borrowed here as a lung-protection reference for ventilated post-arrest children; they are not post-arrest-specific. SpO₂ and PaCO₂ targets still follow PALS 2025/Topjian above.</span></div>
+  <table class="stack"><thead><tr><th><span class="zh">項目</span><span class="en">Item</span></th><th><span class="zh">PALICC-2 建議</span><span class="en">PALICC-2 recommendation</span></th><th><span class="zh">強度</span><span class="en">Strength</span></th><th><span class="zh">出處</span><span class="en">Source</span></th></tr></thead><tbody id="palBody"></tbody></table>
+  <div class="note gap"><span class="zh">PALICC-2 沒有給呼吸次數、FiO₂ 起始值或建議的呼吸模式（3.1：無法建議特定模式）；ARDSNet 低 PEEP／高 FiO₂ 對照表在 PALICC-2 補充表 1，執行摘要裡沒有數值，本頁未列。請依 PICU／單位規範設定，再用 ABG、SpO₂、ETCO₂ 調整。</span><span class="en">PALICC-2 gives no respiratory rate, starting FiO₂ or preferred mode (3.1: no mode can be recommended). The ARDSNet lower PEEP/higher FiO₂ table is in PALICC-2 Supplemental Table 1, not in the executive summary, so it is not reproduced here. Set these per PICU/local protocol and titrate to ABG, SpO₂ and ETCO₂.</span></div>
+ </section>
+
+ <section id="drugs">
+  <h2><span class="zh">輸液與血管活性藥物</span><span class="en">Fluids and vasoactive infusions</span></h2>
+  <p class="note"><span class="zh">在上方填體重，劑量欄會算出該體重的每分鐘劑量（mcg/min 或 U/min）。泡製濃度與 mL/h 依單位藥局規範，本頁不提供。</span><span class="en">Enter weight above to see the per-minute dose (mcg/min or U/min) for this child. Concentrations and mL/h follow your pharmacy’s standards and are not given here.</span></p>
+  <table class="stack"><thead><tr><th><span class="zh">藥物</span><span class="en">Drug</span></th><th>Receptor</th><th><span class="zh">劑量</span><span class="en">Dose</span></th><th><span class="zh">主要作用</span><span class="en">Main action</span></th><th><span class="zh">何時用</span><span class="en">When to use</span></th></tr></thead><tbody id="drugBody"></tbody></table>
+  <p class="src" id="drugSrc"></p>
+  <div class="note" id="drugNotes"></div>
+ </section>
+
+ <section id="beyond">
+  <h2><span class="zh">Fig 3 之外的常見步驟</span><span class="en">Other steps beyond Fig 3</span></h2>
+  <p><span class="zh">以下不在 PALS 2025 Figure 3，取自 Topjian 2019 與台灣 PALS 課程，每條標出處。</span><span class="en">Not part of PALS 2025 Figure 3; drawn from Topjian 2019 and the Taiwan PALS course, each item cited.</span></p>
+  <div id="beyondList"></div>
+ </section>
+
+ <section id="diff">
+  <h2><span class="zh">來源之間的差異</span><span class="en">Where sources differ</span></h2>
+  <table class="stack"><thead><tr><th><span class="zh">項目</span><span class="en">Topic</span></th><th>PALS 2025</th><th><span class="zh">其他來源</span><span class="en">Other sources</span></th><th><span class="zh">本頁採用</span><span class="en">This page</span></th></tr></thead><tbody id="diffBody"></tbody></table>
+  <div class="note gap"><span class="zh">來源沒有提供：各年齡血壓第 10 百分位數值表、鎮靜與抗癲癇藥劑量、電解質具體目標值、藥物泡製濃度。請查單位常用表或藥典。</span><span class="en">Not provided by the sources: age-based 10th-percentile BP values, sedative and antiseizure doses, numeric electrolyte targets, infusion concentrations. Use local tables or a drug reference.</span></div>
+ </section>
+
+ <section id="refs">
+  <h2><span class="zh">出處</span><span class="en">References</span></h2>
+  <ol class="refs">
+   <li>Lasa JJ, et al. Part 8: Pediatric Advanced Life Support: 2025 AHA and AAP Guidelines for CPR and ECC. <i>Circulation</i>. 2025;152(suppl 2):S479–S537. <a href="https://doi.org/10.1161/CIR.0000000000001368">doi:10.1161/CIR.0000000000001368</a>（Figure 3, p. S499）</li>
+   <li>Topjian AA, et al. Pediatric Post–Cardiac Arrest Care: A Scientific Statement From the AHA. <i>Circulation</i>. 2019;140:e194–e233. <a href="https://doi.org/10.1161/CIR.0000000000000697">doi:10.1161/CIR.0000000000000697</a></li>
+   <li>Morgan RW, et al. Pediatric in-hospital cardiac arrest and cardiopulmonary resuscitation in the United States. <i>JAMA Pediatr</i>. 2021;175(3):293–302. <a href="https://doi.org/10.1001/jamapediatrics.2020.5039">doi:10.1001/jamapediatrics.2020.5039</a></li>
+   <li>Emeriaud G, López-Fernández YM, Iyer NP, et al; PALICC-2 Group. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). <i>Pediatr Crit Care Med</i>. 2023;24(2):143–168. <a href="https://doi.org/10.1097/PCC.0000000000003147">doi:10.1097/PCC.0000000000003147</a>（Section 3 Invasive Ventilatory Support; 5.3; 6.1–6.3）</li>
+   <li>台灣兒童胸腔暨重症醫學會 PALS 課程〈Post Resuscitation Care 急救後處置〉2026 V4（呂立醫師彙整，彭純芝醫師 2026/01 更新）。</li>
+  </ol>
+  <p style="font-size:14px;color:var(--mute)"><span class="zh">COR = 建議等級；LOE = 證據等級（AHA 定義）。</span><span class="en">COR = class of recommendation; LOE = level of evidence (AHA).</span></p>
+ </section>
+</main>
+<footer><div class="wrap">
+ <span class="zh">更新日期 2026-12-31 · 製作者 秦家翊 · 僅供教學使用</span><span class="en">Updated 2026-12-31 · Author Chia-Yi Chin (秦家翊) · For education only</span>
+</div></footer>
+
+<script>
+{
+const t=(zh,en)=>`<span class="zh">${zh}</span><span class="en">${en}</span>`;
+const P='PALS 2025',T='Topjian 2019',TW='台灣 PALS 課程';
+
+const TARGETS=[
+ ['SpO₂','94–99%',P+' S496'],
+ ['PaCO₂','35–45 mm Hg',P+' S497'],
+ [t('血壓','BP'),t('SBP 與 MAP > P10','SBP & MAP > P10'),P+' S496'],
+ [t('核心體溫（昏迷）','Core temp (comatose)'),'≤ 37.5 °C',P+' S496'],
+ [t('回溫速度','Rewarming'),'≤ 0.5 °C / 2 h',T+' e204'],
+ [t('低血糖','Hypoglycemia'),t('兒童 ≤ 60 mg/dL','Child ≤ 60 mg/dL'),T+' e206'],
+ [t('預後判斷','Prognosis'),'≥ 72 h',P+' Fig 3']
+];
+
+const S=[
+{id:'a',zh:'確保正常血氧與正常血碳酸',en:'Ensure normoxia and normocapnia',items:[
+ {id:'a1',zh:'監測 SpO₂，目標 94–99%（或該病童平常／適合的血氧飽和度）',en:'Monitor SpO₂ and target 94%–99% (or child’s normal/appropriate oxygen saturation).',cor:'COR 2b, LOE C-LD',n:[
+  ['可將氧氣往下調，以 SpO₂ 94–99% 為目標；以病童原本狀況適合的正常血氧為目標。','It may be reasonable to wean oxygen to SpO₂ 94%–99% and target normoxemia appropriate to the underlying condition.',P+' S496'],
+  ['SpO₂ 100% 可能對應 PaO₂ 約 80–500 mm Hg；SpO₂ 100% 時盡量調降 FiO₂，用最低可行的 FiO₂。','SpO₂ 100% may correspond to PaO₂ ~80–500 mm Hg; if 100%, wean FiO₂ and use the lowest possible FiO₂.',P+' S497；'+T+' e203'],
+  ['調氧過程中要避免低血氧。','Avoid hypoxemia, particularly during oxygen titration.',T+' e203'],
+  ['發紺型心臟病等，以該病童適合的數值為目標。','In cyanotic heart disease and similar, target the value appropriate for the child.',T+' e203'],
+  ['膚色較深者，脈搏血氧計可能高估，低血氧可能被漏掉。','Pulse oximeters may overestimate saturation in darker skin, so hypoxemia may be missed.',P+' S497']]},
+ {id:'a2',zh:'測 PaCO₂，依病童原本狀況設定目標，避免嚴重高碳酸或低碳酸血症',en:'Measure and target PaCO₂ appropriate to the patient’s underlying condition and limit exposure to severe hypercapnia or hypocapnia.',cor:'COR 2b, LOE C-LD',n:[
+  ['正常碳酸：PaCO₂ 35–45 mm Hg；慢性高碳酸者以其平常值為目標。','Normocapnia: PaCO₂ 35–45 mm Hg, or the patient’s baseline if chronically hypercapnic.',P+' S497'],
+  ['低碳酸 → 腦血管收縮；高碳酸 → 腦血管擴張、腦水腫。','Hypocapnia → cerebral vasoconstriction; hypercapnia → cerebral vasodilation and edema.',T+' e203'],
+  ['一項 223 名兒童的研究中，PaCO₂ < 30 與 > 50 mm Hg 都與死亡獨立相關。','In a study of 223 children, PaCO₂ <30 and >50 mm Hg were each independently associated with mortality.',T+' e203'],
+  ['ROSC 後盡快、並在開始機械通氣後 10–15 分鐘內抽 ABG。','Arterial blood gas as soon as possible after ROSC and within 10–15 min of starting mechanical ventilation.',T+' e203（2010 PALS）'],
+  ['ETCO₂ 不宜直接當 PaCO₂ 用：心輸出量與死腔會影響兩者關係。','Be cautious using ETCO₂ as a surrogate for PaCO₂: cardiac output and dead space affect the correlation.',T+' e203']]}
+]},
+{id:'b',zh:'優化心臟功能與器官灌流',en:'Optimize cardiac function and end-organ perfusion',items:[
+ {id:'b1',zh:'心電監視（telemetry）',en:'Monitor with cardiac telemetry.',n:[
+  ['常見：PAC／PVC、SVT、VT；傳導阻滯少見，但可能是心肌炎的表現。','Common: PACs/PVCs, SVT, VT; heart block is unusual but may signal myocarditis.',T+' e200–e201'],
+  ['不建議常規預防性抗心律不整藥；期前收縮通常維持灌流與水分電解質即可，常可藉調整升壓藥劑量改善。','No routine prophylactic antiarrhythmics; premature beats usually need only adequate perfusion and normal fluid/electrolytes, often controlled by adjusting vasoactive doses.',T+' e201'],
+  ['懷疑 long QT 時避免延長 QT 的藥（如 amiodarone、procainamide、sotalol）；持續心律不整常需會診小兒心臟電生理。','In suspected long-QT, avoid QT-prolonging drugs (e.g., amiodarone, procainamide, sotalol); ongoing arrhythmias often need pediatric EP consultation.',T+' e201'],
+  ['TTM 時常見心搏過緩，通常不需治療。','Bradycardia is common with TTM and usually needs no treatment.',T+' e201'],
+  ['12 導程心電圖可能有助找出心跳停止原因。','A 12-lead ECG may help identify the cause of arrest.',TW]]},
+ {id:'b2',zh:'監測動脈血壓',en:'Monitor arterial blood pressure.',cor:'COR 1, LOE C-EO',n:[
+  ['有資源時建議連續動脈壓監測，以發現並治療低血壓。','Continuous arterial pressure monitoring is recommended when resources are available, to identify and treat hypotension.',P+' S496'],
+  ['ROSC 後低血壓（< 第 5 百分位）常見，發生率 25–50%。','Hypotension (<5th percentile) after ROSC is common, 25%–50%.',P+' S496']]},
+ {id:'b3',zh:'每天檢視血流動力學目標',en:'Review hemodynamic goals daily.',n:[
+  ['為每位病人設定具體目標並每天檢視；個別化調整，改善灌流但不過度增加心肌負擔。','Set specific goals and review daily; individualize to optimize perfusion without excessive myocardial work.',T+' e200, e208']]},
+ {id:'b4',zh:'監測血清乳酸與尿量，作為治療參考',en:'Monitor serum lactate and urine output to help guide therapies.',n:[
+  ['Topjian 2019 另加中心靜脈血氧飽和度（ScvO₂）。','Topjian 2019 also lists central venous oxygen saturation (ScvO₂).',T+' e200, e208'],
+  ['可考慮放導尿管監測尿量。','Consider a urinary catheter to monitor urine output.',TW]]},
+ {id:'b5',zh:'用輸液 bolus，必要時加強心劑或升壓劑，維持收縮壓與平均動脈壓 > 該年齡第 10 百分位',en:'Use parenteral fluid bolus with or without inotropes or vasopressors to maintain SBP and MAP greater than the 10th percentile for age.',cor:'COR 1, LOE B-NR',n:[
+  ['輸液：等張晶體液 20 mL/kg IV/IO；懷疑心臟功能差時給較小量（如 10 mL/kg）。上方填體重會換算 mL。','Fluids: 20 mL/kg isotonic crystalloid IV/IO; smaller boluses (e.g., 10 mL/kg) if poor cardiac function is suspected. Enter weight above for mL.',T+' Fig 3, e201'],
+  ['輸液無效：低血壓休克 → epinephrine、dopamine、norepinephrine；血壓正常的休克 → dobutamine、dopamine、epinephrine、milrinone。劑量見「藥物劑量」（依秦家翊投影片）。','Fluid-refractory: hypotensive shock → epinephrine, dopamine, norepinephrine; normotensive shock → dobutamine, dopamine, epinephrine, milrinone. Doses under “Drugs”.',T+' Fig 3, e201'],
+  ['同時找並處理可逆原因（H’s & T’s）。','Identify and treat contributing factors (H’s and T’s).',T+' Fig 3, e201'],
+  ['Topjian 2019 寫 SBP > 第 5 百分位；PALS 2025 改為 SBP 與 MAP 都 > 第 10 百分位，本頁採 PALS 2025。','Topjian 2019 used SBP >5th percentile; PALS 2025 says SBP and MAP >10th percentile. This page follows PALS 2025.',P+' S496']]},
+ {id:'b6',zh:'考慮心臟超音波評估心肌功能',en:'Consider echocardiography to assess for myocardial dysfunction.',n:[
+  ['心肌功能障礙不論病因都常見，通常在數小時內出現，48–72 小時緩解。','Myocardial dysfunction is common regardless of cause, typically within hours, resolving in 48–72 h.',P+' S496'],
+  ['持續不穩、再次停止風險高時，可考慮 ECMO；以 ECPR 啟動者在急救後持續到能脫離。','ECMO can be considered with ongoing instability and high risk of re-arrest; if started as ECPR, it continues until the patient can be separated.',T+' e201–e202']]},
+ {id:'b7',zh:'維持電解質在正常範圍，避免致命性心律不整',en:'Maintain electrolytes within normal ranges to avoid possible life-threatening arrhythmias.',n:[
+  ['檢查血液氣體、電解質與鈣。','Assess blood gas, serum electrolytes, and calcium.',T+' Fig 3, e201'],
+  ['誘導低溫時會出現低鉀、低磷、低鎂、低鈣，可能誘發心律不整；誘導期特別要密切監測。','Hypothermia induction causes hypokalemia, hypophosphatemia, hypomagnesemia and hypocalcemia, which may cause arrhythmias; monitor closely, especially during induction.',T+' e204']]}
+]},
+{id:'c',zh:'目標體溫管理（TTM）',en:'Apply targeted temperature management (TTM)',items:[
+ {id:'c1',zh:'連續監測核心體溫',en:'Continuously monitor core temperature.',cor:'COR 1, LOE A',n:[
+  ['昏迷者適用；核心部位：肛溫、食道或膀胱。','For comatose patients; core sites: rectal, esophageal, or bladder.',P+' S496；'+T+' e204']]},
+ {id:'c2',zh:'心跳停止後與回溫後都要預防並立即處理發燒',en:'Prevent and treat fever immediately after cardiac arrest and after rewarming.',cor:'COR 1, LOE B-NR',n:[
+  ['昏迷者避免核心體溫 > 37.5 °C。','Comatose: avoid central temperature >37.5 °C.',P+' S496'],
+  ['發燒（≥ 38 °C）要積極治療。','Fever (≥38 °C) should be aggressively treated.',T+' e204']]},
+ {id:'c3',zh:'若昏迷：TTM 32–34 °C 之後接 36–37.5 °C，或只做 36–37.5 °C，最多 5 天',en:'If patient is comatose, apply TTM (32–34 °C) followed by (36–37.5 °C) or only TTM (36–37.5 °C) for up to 5 days.',cor:'COR 2a, LOE B-R（24 h–18 y）',n:[
+  ['THAPCA 做法：32–34 °C 48 小時，16–24 小時回溫，36–37.5 °C 維持到開始 TTM 後 120 小時。','THAPCA: 32–34 °C for 48 h, rewarm over 16–24 h, then 36–37.5 °C until 120 h after TTM start.',T+' e203'],
+  ['體溫 < 32 °C 與死亡率增加相關，做 32–34 °C 時要嚴防低於 32 °C。台灣 PALS 課程寫「不要讓體溫低於 33 °C」。','Temperatures <32 °C are associated with increased mortality; prevent <32 °C. The Taiwan PALS course says not below 33 °C.',T+' e204；'+TW],
+  ['靜脈推注冷生理食鹽水可能造成嚴重心搏過緩。','IV push of cold saline may cause profound bradycardia.',T+' e204'],
+  ['低溫會降低胰島素敏感度（高血糖），也可能有心搏過緩、低血壓、血小板低。','Hypothermia lowers insulin sensitivity (hyperglycemia); bradycardia, hypotension and thrombocytopenia are seen.',T+' e204']]},
+ {id:'c4',zh:'預防顫抖',en:'Prevent shivering.',n:[
+  ['顫抖增加腦代謝，也讓體溫不穩；32–34 °C 與 36–37.5 °C 都會發生。','Shivering raises cerebral metabolic rate and destabilizes temperature; it occurs at both 32–34 °C and 36–37.5 °C.',T+' e205'],
+  ['Opioid（bolus 或滴注）常為第一線；積極使用鎮靜藥或 opioid 可能造成低血壓。','Opioids (bolus or infusion) are common first-line; aggressive sedatives/opioids may cause hypotension.',T+' e205']]},
+ {id:'c5',zh:'回溫是低血壓、電解質異常、低血糖與抽搐的高風險期',en:'Remember that rewarming is a high-risk time for hypotension, electrolyte abnormalities, hypoglycemia, and seizures.',n:[
+  ['回溫速度一般不快於每 2 小時 0.5 °C。','Rewarm no faster than 0.5 °C every 2 hours.',T+' e204'],
+  ['回溫期間監測血壓並治療低血壓；回溫後預防發燒。','Monitor BP and treat hypotension during rewarming; prevent fever after rewarming.',T+' Table 3, e208']]}
+]},
+{id:'d',zh:'神經監測',en:'Provide neuromonitoring',items:[
+ {id:'d1',zh:'意識未回到原本狀態且有資源時，做連續腦波（cEEG）',en:'If patient is not at neurologic baseline and resources are available, monitor with continuous EEG.',cor:'COR 1, LOE C-LD',n:[
+  ['抽搐發生率 5–30%，可為非抽搐型，只有 EEG 看得到。','Seizures occur in 5%–30% and can be nonconvulsive, detectable only on EEG.',P+' S498'],
+  ['盡快開始，多數監測 24–48 小時；做過低溫者持續到恢復正常體溫後 24 小時（ACNS 共識）。','Start as soon as feasible, usually 24–48 h; after hypothermia, continue until 24 h of normothermia (ACNS consensus).',T+' e205']]},
+ {id:'d2',zh:'治療抽搐',en:'Treat seizures.',cor:'COR 1, LOE C-LD',n:[
+  ['非抽搐型癲癇重積：與專家討論後治療是合理的（COR 2a, LOE C-EO）。','Nonconvulsive status epilepticus: reasonable to treat in consultation with experts (COR 2a, LOE C-EO).',P+' S498'],
+  ['常先用 benzodiazepines、levetiracetam 或 phenytoin（來源未給劑量）；注意心律不整、低血壓、呼吸抑制。','Often initially benzodiazepines, levetiracetam, or phenytoin (no doses in sources); watch for arrhythmias, hypotension, respiratory depression.',T+' e206'],
+  ['不建議常規藥物預防抽搐。','No routine pharmacological seizure prophylaxis.',T+' Table 3, e208'],
+  ['肌肉鬆弛劑會遮蔽抽搐。','Neuromuscular blockade masks seizures.',T+' e205']]}
+]},
+{id:'e',zh:'測血糖',en:'Measure glucose',items:[
+ {id:'e1',zh:'測血糖，避免低血糖',en:'Measure blood glucose and avoid hypoglycemia.',n:[
+  ['PALS 課程定義低血糖：新生兒 ≤ 45 mg/dL、兒童 ≤ 60 mg/dL；要避免並迅速治療。','PALS course definition of hypoglycemia: ≤45 mg/dL newly born, ≤60 mg/dL child; avoid and promptly treat.',T+' e206'],
+  ['嚴重高血糖 → 滲透性利尿 → 加重容積不足；要治療明顯高血糖並監測尿量。最佳血糖目標仍不清楚。','Severe hyperglycemia → osmotic diuresis → volume depletion; treat significant hyperglycemia and monitor urine output. The optimal target is unknown.',T+' e206']]}
+]},
+{id:'f',zh:'預防躁動與疼痛',en:'Prevent agitation and pain',items:[
+ {id:'f1',zh:'用鎮靜、抗焦慮與止痛藥達到鎮靜分數目標',en:'Treat with sedatives, anxiolytics, and analgesics to a sedation score target.',n:[
+  ['2010 PALS：止痛如 morphine、fentanyl；鎮靜如 lorazepam、midazolam（來源未給劑量）。','2010 PALS: analgesics (e.g., morphine, fentanyl) and sedatives (e.g., lorazepam, midazolam); no doses in sources.',T+' e205'],
+  ['人機不同步或肺功能嚴重受損時，肌鬆（如 vecuronium、pancuronium）加止痛／鎮靜可能改善氧合與換氣，但會遮蔽抽搐與神經學檢查。','NMB (e.g., vecuronium, pancuronium) with analgesia/sedation may improve oxygenation and ventilation in dyssynchrony or severe lung disease, but masks seizures and the neuro exam.',T+' e205'],
+  ['TTM 時藥物清除延長，會延後神經學評估；低溫時 train-of-four 較不可靠。','TTM prolongs drug clearance and delays neuro assessment; train-of-four is less reliable in hypothermia.',T+' e205']]}
+]},
+{id:'g',zh:'考慮預後',en:'Consider prognosis',items:[
+ {id:'g1',zh:'綜合多種評估（臨床與其他），不依賴單一預測因子',en:'Always consider multiple modalities (clinical and other) over any single predictive factor.',cor:'COR 1, LOE B-NR',n:[
+  ['前 24 小時沒有瞳孔光反射、或前 24 小時的 GCS，不建議用來支持預後不良（COR 3: No Benefit, LOE B-NR）。','Absent pupillary light reflex or the GCS in the first 24 h should not be used to support an unfavorable prognosis (COR 3: No Benefit, LOE B-NR).',P+' S501–S502']]},
+ {id:'g2',zh:'預後判斷至少等到心跳停止後 72 小時',en:'Delay prognostication until at least 72 hours after cardiac arrest.',n:[
+  ['在上方填入 ROSC 時間，會顯示 72 小時的時間點。','Enter the ROSC time above to see the 72-hour mark.',P+' Fig 3']]},
+ {id:'g3',zh:'預後評估可能受 TTM 影響',en:'Remember that prognostic assessments may be modified by TTM.',n:[
+  ['鎮靜藥殘留效果會干擾神經學檢查與預後判斷。','Persistent sedation confounds neurological examination and prognostication.',T+' e204']]}
+]}
+];
+
+const BEYOND=[{id:'x',zh:'其他步驟',en:'Other steps',items:[
+ {id:'x1',zh:'找出並治療造成心跳停止的原因（H’s & T’s）',en:'Identify and treat the cause of arrest (H’s and T’s).',n:[['原因沒矯正，有再次傷害或再次停止的風險；例如敗血症、呼吸衰竭、高血鉀、外傷。','Uncorrected causes risk secondary injury or re-arrest, e.g., sepsis, respiratory failure, hyperkalemia, trauma.',T+' e203–e204']]},
+ {id:'x2',zh:'盡快取得 SAMPLE 病史，做二次評估',en:'Obtain a SAMPLE history and perform a secondary survey.',n:[['症狀、過敏、藥物、過去病史、最後進食、事件經過。','Signs/symptoms, allergies, medications, past history, last meal, events.',TW]]},
+ {id:'x3',zh:'建立安全靜脈通路（最好兩條）後移除骨內針（IO）',en:'Remove the IO after securing IV access (ideally two lines).',n:[]},
+ {id:'x4',zh:'胸部 X 光：確認氣管內管位置、心臟大小、肺部',en:'Chest X-ray for ETT position, heart size and lungs.',n:[]},
+ {id:'x5',zh:'考慮早期腦部影像，找可治療的病因',en:'Consider early brain imaging to diagnose treatable causes of arrest.',n:[['','',T+' Table 3, e208']]},
+ {id:'x6',zh:'監測出血與凝血異常（ECMO 病人尤其重要）',en:'Monitor for bleeding and coagulopathy (especially on ECMO).',n:[['','',T+' e208']]},
+ {id:'x7',zh:'需要轉送時立即聯繫轉送與接收團隊，預備途中問題；轉送途中監測 ETCO₂',en:'If transfer is needed, contact transport and receiving teams early, prepare for problems en route, and monitor ETCO₂ during transport.',n:[]},
+ {id:'x8',zh:'與家屬持續溝通，支持家屬與醫療團隊',en:'Keep communicating with the family; support family and staff.',n:[]}
+]}];
+for(const i of BEYOND[0].items) if(!i.n.length) i.n=[['','',TW]];
+BEYOND[0].items[1].n[0][2]=TW;
+
+const VENT=[
+ ['SpO₂',t('94–99%（或病童適合值）；SpO₂ 100% 時調降 FiO₂，用最低可行的 FiO₂','94%–99% (or child-appropriate); if 100%, wean to the lowest possible FiO₂'),P+' S496–S497；'+T+' e203'],
+ ['PaO₂',t('正常，或依病童狀況（如發紺型心臟病）；避免低血氧。研究中高氧多定義為 PaO₂ > 300 mm Hg','Normal, or appropriate for the condition (e.g., cyanotic heart disease); avoid hypoxemia. Studies define hyperoxia as PaO₂ >300 mm Hg'),T+' e202–e203'],
+ ['PaCO₂',t('35–45 mm Hg，或慢性高碳酸者的平常值；避免嚴重高／低碳酸','35–45 mm Hg, or baseline if chronically hypercapnic; avoid severe hyper-/hypocapnia'),P+' S497'],
+ ['ABG',t('ROSC 後盡快，並在開始機械通氣後 10–15 分鐘內','As soon as possible after ROSC and within 10–15 min of starting ventilation'),T+' e203'],
+ [t('肺保護','Lung protection'),t('低潮氣容積＋PEEP，減少肺傷害與血流動力學影響；數值見下方 PALICC-2','Low inspiratory volume + PEEP to limit lung injury and hemodynamic compromise; numbers in PALICC-2 below'),T+' e203'],
+ ['ETCO₂',t('可輔助監測，但不能直接當 PaCO₂；轉送與檢查途中要監測','Useful for monitoring but not a substitute for PaCO₂; monitor during transport and procedures'),T+' e203；'+TW],
+ [t('人機不同步','Dyssynchrony'),t('肌鬆＋止痛／鎮靜可改善氧合換氣，但會遮蔽抽搐','NMB with analgesia/sedation may help, but masks seizures'),T+' e205'],
+ [t('建議等級','Evidence'),t('氧合與換氣三條建議都是 COR 2b, LOE C-LD','All three oxygenation/ventilation recommendations are COR 2b, LOE C-LD'),P+' S496–S497']
+];
+
+const PC='PALICC-2';
+const PAL=[
+ [t('潮氣容積 Vt','Tidal volume'),t('6–8 mL/kg（避免 > 8 mL/kg）；為了守住平台壓與驅動壓上限，可用 < 6 mL/kg；< 4 mL/kg 要小心。體重用「理想體重與實際體重較小者」','6–8 mL/kg (avoid >8 mL/kg); use <6 mL/kg if needed to stay within plateau and driving pressure limits; use <4 mL/kg with caution. Use the lesser of predicted and actual body weight')+'<span class="calc" id="vtCalc"></span>',t('條件式，證據很低','Conditional, very low'),PC+' 3.2; 6.1.2'],
+ [t('平台壓 Pplat','Plateau pressure'),t('≤ 28 cm H₂O（無經肺壓測量時）；胸壁順應性差者可到 29–32 cm H₂O；在靜態或近靜態下測量','≤28 cm H₂O (without transpulmonary pressure); may be 29–32 cm H₂O with reduced chest wall compliance; measure under static or quasi-static conditions'),t('條件式，證據很低','Conditional, very low'),PC+' 3.3.1; 6.2.3'],
+ [t('驅動壓 ΔP','Driving pressure'),t('≤ 15 cm H₂O（靜態下測量）','≤15 cm H₂O (measured under static conditions)'),t('條件式，證據很低','Conditional, very low'),PC+' 3.3.2'],
+ ['PEEP',t('依氧合／氧氣輸送、血流動力學與靜態順應性綜合調整；一般維持在 ARDSNet 低 PEEP／高 FiO₂ 表的數值以上；調 PEEP 時不要超過平台壓與驅動壓上限','Titrate to oxygenation/O₂ delivery, hemodynamics and static compliance; typically keep at or above the ARDSNet lower PEEP/higher FiO₂ table; avoid exceeding plateau and driving pressure limits'),t('調整方式：條件式，證據很低；不低於 ARDSNet 表：強建議，中等證據','Titration: conditional, very low; at or above ARDSNet table: strong, moderate'),PC+' 3.4.1–3.4.3'],
+ ['SpO₂',t('PARDS 輕／中度 92–97%；重度在 PEEP 優化後可接受 < 92%；避免長時間 < 88% 或 > 97%；SpO₂ < 92% 時監測 ScvO₂ 與氧氣輸送指標','PARDS mild/moderate 92%–97%; severe: <92% acceptable after optimizing PEEP; avoid prolonged <88% or >97%; if <92%, monitor ScvO₂ and O₂ delivery markers'),t('條件式，低證據；良好實務','Conditional, low; good practice'),PC+' 3.9.1–3.9.4'],
+ [t('pH／允許性高碳酸','pH / permissive hypercapnia'),t('PARDS 可允許高碳酸到 pH ≥ 7.20 以守住壓力與 Vt 範圍。例外：顱內高壓、嚴重肺高壓、部分先天性心臟病、血流動力學不穩、明顯心室功能不良','PARDS: permissive hypercapnia to pH ≥7.20 to stay within pressure and Vt limits. Exceptions: intracranial hypertension, severe pulmonary hypertension, select congenital heart disease, hemodynamic instability, significant ventricular dysfunction'),t('條件式，證據很低','Conditional, very low'),PC+' 3.10.1'],
+ [t('碳酸氫鈉','Bicarbonate'),t('不常規使用；嚴重代謝性酸中毒或肺高壓影響心臟功能、血流動力學時可考慮','Not routine; consider when severe metabolic acidosis or pulmonary hypertension impairs cardiac function or hemodynamics'),t('條件式，低證據','Conditional, low'),PC+' 3.10.2'],
+ [t('監測','Monitoring'),t('連續監測 Vt（依迴路順應性校正）、平台壓與驅動壓、流量／壓力波形與內生性 PEEP；插管時連續監測 CO₂（ETCO₂ 波形或容積式 capnography）','Continuously monitor Vt (corrected for circuit compliance), plateau and driving pressure, flow/pressure curves and intrinsic PEEP; continuous CO₂ monitoring (ETCO₂ curve or volumetric capnography) during invasive ventilation'),t('良好實務','Good practice'),PC+' 6.2.1–6.2.4; 6.3.3'],
+ [t('氣管內管','ETT'),t('使用有氣囊的氣管內管','Use cuffed endotracheal tubes'),t('良好實務','Good practice'),PC+' 3.11'],
+ [t('肌肉鬆弛','Neuromuscular blockade'),t('鎮靜下仍無法達到有效且保護性的通氣時，加上最少而有效的肌鬆；依團隊設定的深度監測調整','If effective, protective ventilation cannot be achieved with sedation, add minimal yet effective NMB; monitor and titrate to the team’s goal depth'),t('條件式，證據很低','Conditional, very low'),PC+' 5.3.1–5.3.2']
+];
+
+const DS=t('秦家翊投影片〈常用 Pediatric vasoactive agents 劑量〉（SSC-Peds 2020・Lexicomp Peds・PALS 2026 V4）','Chia-Yi Chin slide “Common pediatric vasoactive agents” (SSC-Peds 2020 · Lexicomp Peds · PALS 2026 V4)');
+const DRUGS=[
+ {d:'Epinephrine',rc:'α + β1 + β2',dose:'0.05–0.3 → 0.3–1.0 (high) mcg/kg/min',c:[[0.05,0.3,'mcg/min'],[0.3,1,'mcg/min',t('高劑量','high')]],act:t('強心；高劑量 ↑SVR','Inotrope; ↑SVR at high dose'),use:t('Cold shock、過敏','Cold shock, anaphylaxis')},
+ {d:'Norepinephrine',rc:'α ≫ β1',dose:'0.05–0.5 mcg/kg/min',c:[[0.05,0.5,'mcg/min']],act:t('升壓','Vasopressor'),use:'Warm shock'},
+ {d:'Milrinone',rc:'PDE-3 inhibitor',dose:'0.25–0.75 mcg/kg/min',c:[[0.25,0.75,'mcg/min']],act:'Inodilator',use:t('BP 夠但 CO 差','Adequate BP, low cardiac output')},
+ {d:'Dobutamine',rc:'β1 > β2',dose:'2.5–20 mcg/kg/min',c:[[2.5,20,'mcg/min']],act:t('強心','Inotrope'),use:t('心因性','Cardiogenic')},
+ {d:'Vasopressin',rc:'V1 receptor',dose:'0.0002–0.002 U/kg/min',c:[[0.0002,0.002,'U/min']],act:t('純血管收縮','Pure vasoconstrictor'),use:'Catecholamine-resistant'},
+ {d:'Dopamine',rc:t('D、β、α（依劑量）','D, β, α (dose-dependent)'),dose:'5–10 (β)；> 10 (α) mcg/kg/min',c:[[5,10,'mcg/min','β'],[10,null,'mcg/min','α']],act:t('混合作用，二線','Mixed, second line'),use:t('沒有 epi／NE 時','When epi/NE unavailable')},
+ {d:'Hydrocortisone',rc:'Glucocorticoid',dose:'2 mg/kg → 1 mg/kg q6h',c:[[2,null,'mg',t('首劑','first dose')],[1,null,'mg q6h']],act:t('恢復升壓劑反應','Restores vasopressor response'),use:'Catecholamine-refractory'}
+];
+
+const DIFF=[
+ [t('升壓藥劑量','Vasoactive doses'),t('未列劑量','No doses given'),t('Topjian 2019 表 2：Epi 0.1–1、NE 0.1–2、Dopamine 2–20、Dobutamine 2–20 μg/kg/min；台灣課程另列 milrinone loading 50 μg/kg 與 nitroprusside','Topjian 2019 Table 2: epi 0.1–1, NE 0.1–2, dopamine 2–20, dobutamine 2–20 μg/kg/min; Taiwan course also lists milrinone 50 μg/kg load and nitroprusside'),t('採秦家翊投影片（SSC-Peds 2020・Lexicomp・PALS 2026 V4）','Uses Chin slide (SSC-Peds 2020 · Lexicomp · PALS 2026 V4)')],
+ ['SpO₂',t('94–99%（急救後，COR 2b）','94%–99% (post-arrest, COR 2b)'),t('PALICC-2（PARDS）：輕／中度 92–97%，避免長時間 > 97%','PALICC-2 (PARDS): mild/moderate 92%–97%, avoid prolonged >97%'),t('急救後採 PALS 2025；兩者重疊範圍為 94–97%','Post-arrest: PALS 2025; the two ranges overlap at 94%–97%')],
+ ['PaCO₂／pH',t('PaCO₂ 35–45 mm Hg 或病人平常值；避免嚴重高／低碳酸','PaCO₂ 35–45 mm Hg or baseline; avoid severe hyper-/hypocapnia'),t('PALICC-2（PARDS）：允許性高碳酸到 pH ≥ 7.20；但顱內高壓、血流動力學不穩、明顯心室功能不良列為例外','PALICC-2 (PARDS): permissive hypercapnia to pH ≥7.20, but intracranial hypertension, hemodynamic instability and significant ventricular dysfunction are listed exceptions'),t('急救後採 PALS 2025 的正常碳酸','Post-arrest: PALS 2025 normocapnia')],
+ [t('血壓目標','BP target'),'SBP & MAP > P10（COR 1, B-NR）',t('Topjian 2019：SBP > P5；台灣課程：SBP > P10','Topjian 2019: SBP > P5; Taiwan course: SBP > P10'),'PALS 2025'],
+ [t('低溫下限','Lowest temperature'),t('TTM 32–34 °C','TTM 32–34 °C'),t('Topjian 2019：避免 < 32 °C；台灣課程：不要低於 33 °C','Topjian 2019: avoid <32 °C; Taiwan course: not below 33 °C'),t('避免 < 32 °C（依 Topjian），單位若用 33 °C 依單位','Avoid <32 °C (Topjian); follow local 33 °C rule if used')],
+ [t('TTM 適用年齡','TTM age range'),t('24 h–18 y 昏迷者（COR 2a, B-R）','Comatose, 24 h–18 y (COR 2a, B-R)'),t('THAPCA：> 2 天至 < 18 歲','THAPCA: >2 days to <18 y'),'PALS 2025'],
+ [t('監測項目','Monitoring'),t('乳酸、尿量','Lactate, urine output'),t('Topjian 2019 加 ScvO₂','Topjian 2019 adds ScvO₂'),t('三者都列','All three listed')]
+];
+
+let st={checks:{},wt:'',rosc:'',lang:'both'};
+const KEY='postArrestChecklist.v1';
+const $=i=>document.getElementById(i);
+const all=[...S,...BEYOND].flatMap(g=>g.items);
+const fig3=S.flatMap(g=>g.items);
+const fmt=n=>{const r=Math.round(n*100)/100;return r.toLocaleString('en-US',{maximumFractionDigits:2})};
+const pad=n=>String(n).padStart(2,'0');
+const stampTxt=ms=>{const d=new Date(ms);return `${pad(d.getMonth()+1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`};
+
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+function itemHTML(i){
+ const notes=i.n.filter(x=>x[0]||x[2]);
+ const nl=notes.map(([z,e,s])=>`<li>${z?t(z,e):''}${s?` <span class="src">${s}</span>`:''}</li>`).join('');
+ return `<div class="it" id="it-${i.id}"><div class="row"><input type="checkbox" id="c-${i.id}" data-id="${i.id}"><label for="c-${i.id}">${t(i.zh,i.en)}${i.cor?`<span class="cor">${i.cor}</span>`:''}</label></div><div class="stamp" id="s-${i.id}"></div>${notes.some(x=>x[0])?`<details><summary>${t('注意事項','Notes')}</summary><ul>${nl}</ul></details>`:(nl?`<ul style="margin:4px 0 0 42px;padding:0;list-style:none">${nl}</ul>`:'')}</div>`;
+}
+function grpHTML(g){return `<div class="grp"><div class="hd"><h3>${t(g.zh,g.en)}</h3><span class="n" id="n-${g.id}"></span></div>${g.items.map(itemHTML).join('')}</div>`}
+
+$('targets').innerHTML=TARGETS.map(([k,v,s])=>`<div><div class="k">${k}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join('');
+$('list').innerHTML=S.map(grpHTML).join('');
+$('beyondList').innerHTML=BEYOND.map(grpHTML).join('');
+$('ventBody').innerHTML=VENT.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td><span class="src">${r[2]}</span></td></tr>`).join('');
+$('palBody').innerHTML=PAL.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td><span class="src">${r[3]}</span></td></tr>`).join('');
+$('diffBody').innerHTML=DIFF.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+$('drugSrc').innerHTML=t('劑量出處：','Doses: ')+DS;
+$('drugNotes').innerHTML=t('選藥：輸液無效且全身血管阻力低時，用 norepinephrine 合理；在高度監測環境，milrinone 等 inodilator 可用於全身或肺血管阻力增加的心肌功能障礙（台灣 PALS 課程）。目前沒有資料指出哪一種升壓藥或組合最好，要依病人個別調整（Topjian 2019 e200）。','Choice: norepinephrine is reasonable for fluid-refractory shock with low SVR; in a highly monitored setting, inodilators such as milrinone can treat myocardial dysfunction with raised systemic or pulmonary vascular resistance (Taiwan PALS course). No data identify a preferred agent or combination; individualize (Topjian 2019 e200).');
+
+function renderDrugs(){
+ const w=parseFloat(st.wt);const ok=w>0&&w<=150;
+ const f=v=>v<0.01?v.toFixed(4).replace(/0+$/,''):fmt(v);
+ $('drugBody').innerHTML=DRUGS.map(r=>{
+  const c=ok?`<span class="calc">${w} kg → ${r.c.map(([a,b,u,l])=>`${l?l+' ':''}${b==null?(r.d==='Dopamine'?'> ':'')+f(a*w):f(a*w)+'–'+f(b*w)} ${u}`).join('；')}</span>`:'';
+  return `<tr><td><b>${r.d}</b></td><td>${r.rc}</td><td><span class="dose">${r.dose}</span>${c}</td><td>${r.act}</td><td>${r.use}</td></tr>`}).join('');
+ $('vtCalc').innerHTML=ok?`${w} kg → Vt ${fmt(6*w)}–${fmt(8*w)} mL（6–8 mL/kg）${t('；若理想體重較低，改用理想體重','; use predicted body weight if lower')}`:'';
+ $('fluidOut').innerHTML=ok?`${t('輸液 bolus','Fluid bolus')}：<strong>${fmt(20*w)} mL</strong>（20 mL/kg）・${t('心臟功能差','Poor cardiac function')} <strong>${fmt(10*w)} mL</strong>（10 mL/kg）<br><span class="src">${T} Fig 3, e201</span>`:t('填入體重，換算輸液量與藥物每分鐘劑量。','Enter weight to calculate fluid volumes and per-minute drug doses.');
+}
+function renderRosc(){
+ const o=$('roscOut');
+ if(!st.rosc){o.innerHTML=t('填入 ROSC 時間，顯示經過時間與 72 小時預後判斷時間點。','Enter ROSC time to show elapsed time and the 72-hour prognosis mark.');return}
+ const r=new Date(st.rosc);if(isNaN(r)){o.textContent='';return}
+ const h=(Date.now()-r)/36e5,p=new Date(r.getTime()+72*36e5);
+ const ps=`${p.getFullYear()}-${pad(p.getMonth()+1)}-${pad(p.getDate())} ${pad(p.getHours())}:${pad(p.getMinutes())}`;
+ o.innerHTML=`${t('距 ROSC','Since ROSC')}：<strong>${h<0?'—':fmt(Math.floor(h*10)/10)+' h'}</strong><br>${t('72 小時時間點','72-hour mark')}：<strong>${ps}</strong>${h>=72?' ✓':''}`;
+}
+function renderChecks(){
+ for(const i of all){const on=!!st.checks[i.id];$('c-'+i.id).checked=on;$('it-'+i.id).classList.toggle('done',on);$('s-'+i.id).textContent=on?'✓ '+stampTxt(st.checks[i.id]):''}
+ for(const g of [...S,...BEYOND]){const d=g.items.filter(i=>st.checks[i.id]).length;$('n-'+g.id).textContent=`${d} / ${g.items.length}`}
+ const d=fig3.filter(i=>st.checks[i.id]).length;
+ $('pbar').style.width=(d/fig3.length*100)+'%';
+ $('ptxt').innerHTML=`Fig 3：${d} / ${fig3.length}`;
+}
+function renderLang(){document.documentElement.dataset.lang=st.lang;for(const b of document.querySelectorAll('.lang button'))b.setAttribute('aria-pressed',b.dataset.l===st.lang)}
+function renderAll(){$('wt').value=st.wt;$('rosc').value=st.rosc;renderLang();renderChecks();renderDrugs();renderRosc()}
+
+document.addEventListener('change',e=>{const id=e.target.dataset?.id;if(!id)return;if(e.target.checked)st.checks[id]=Date.now();else delete st.checks[id];save();renderChecks()});
+$('wt').addEventListener('input',e=>{st.wt=e.target.value;save();renderDrugs()});
+$('rosc').addEventListener('input',e=>{st.rosc=e.target.value;save();renderRosc()});
+for(const b of document.querySelectorAll('.lang button'))b.addEventListener('click',()=>{st.lang=b.dataset.l;save();renderLang()});
+$('resetBtn').addEventListener('click',()=>$('confirm').classList.add('on'));
+$('noReset').addEventListener('click',()=>$('confirm').classList.remove('on'));
+$('yesReset').addEventListener('click',()=>{st={checks:{},wt:'',rosc:'',lang:st.lang};save();renderAll();$('confirm').classList.remove('on')});
+const roscTimer=setInterval(renderRosc,60000);
+
+function start(d){
+ let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+ const src=(d&&d.checks)?d:saved;
+ if(src)st={checks:src.checks||{},wt:src.wt||'',rosc:src.rosc||'',lang:['both','zh','en'].includes(src.lang)?src.lang:'both'};
+ renderAll();
+}
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>st);
+if(hot?.ready)hot.ready(start);else start(hot?.data??{});
+}
+</script>
+</body>
+</html>
